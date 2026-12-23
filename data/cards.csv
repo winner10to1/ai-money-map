@@ -1,0 +1,620 @@
+﻿id,name,type,region,role,headline,as_of
+openai,OpenAI,lab,US,Maker of ChatGPT; OpenAI Group PBC controlled by the nonprofit OpenAI Foundation,$852B value in March 2026; now raising at $1.25T,2026-12
+openai-foundation,OpenAI Foundation,other,US,Nonprofit that controls OpenAI Group and appoints its board,"26% of OpenAI Group at recapitalisation (~$130B, Oct 2025)",2026-12
+sam-altman,Sam Altman,person,US,CEO of OpenAI; director,~$428K 2025 pay; no OpenAI equity,2026-12
+greg-brockman,Greg Brockman,person,US,President and co-founder of OpenAI,"OpenAI stake worth close to $30B (testimony, May 2026)",2026-12
+ilya-sutskever,Ilya Sutskever,person,US,"CEO and co-founder, SSI",~$7B OpenAI stake (sworn testimony),2026-12
+bret-taylor,Bret Taylor,person,US,Chair of the OpenAI board,Chairs the board that controls OpenAI,2026-12
+sarah-friar,Sarah Friar,person,US,Chief Financial Officer,CFO; pay not disclosed,2026-12
+mark-chen,Mark Chen,person,US,Chief Research Officer,Heads research; pay not disclosed,2026-12
+jakub-pachocki,Jakub Pachocki,person,US,Chief Scientist (latest reports),Chief scientist; pay not disclosed,2026-12
+jony-ive,Jony Ive,person,US,"Leads design/creative work at OpenAI through LoveFrom, which stays independent",io deal: ~$6.5B in stock (May 2025); own share not published,2025-05
+elon-musk,Elon Musk,person,US,"CEO, CTO and chairman of SpaceX; founder of xAI","$54,080 SpaceX salary; ~84-85% of votes",2026-12
+openai-employees,OpenAI current and former employees,other,US,Equity holders in OpenAI Group,$1.5M average stock comp per employee (2025),2026-12
+microsoft,Microsoft,bigtech,US,Azure cloud and Copilot; about 24% owner of OpenAI,Calendar-2026 capex guide ~$170B,2026-12
+softbank,SoftBank Group,fund,Japan,Japanese investment holding company; largest single financial backer of OpenAI,$64.6B into OpenAI for ~13%,2026-11
+amazon,Amazon,bigtech,US,"AWS cloud, Trainium chips; big backer of Anthropic and OpenAI",2026 cash capex ~$220B; 2025 $131.8B,2026-12
+nvidia,Nvidia,chip,US,Largest designer of AI chips,$115.8B revenue in Q3 FY2027 (to 25 Oct 2026),2026-12
+amd,AMD,chip,US,No.2 AI GPU and server CPU designer,$13.4B revenue Q3 2026; 320M penny warrants issued,2026-12
+broadcom,Broadcom,chip,US,Custom AI accelerator and networking chip designer,FY2027 AI chip revenue target $125B,2026-12
+cerebras,Cerebras,chip,US,"Wafer-scale AI chip maker, listed May 2026",IPO raised $5.55B at $185,2026-12
+oracle,Oracle,cloud,US,"Database firm turned AI cloud landlord, led by OpenAI contract",FY27 capex $90-95B; borrowings $134.9B,2026-12
+coreweave,CoreWeave,cloud,US,Largest listed GPU cloud (neocloud),"$47.5B debt; $132.3B backlog (Sept 30, 2026)",2026-12
+alphabet,Alphabet (Google),bigtech,US,"Google's parent: Search, Cloud, TPU chips, Gemini",2026 capex guide $195-205B; 2025 actual $91.4B,2026-12
+sb-energy,SB Energy,supplychain,US,SoftBank-backed developer of the Ohio AI campus for OpenAI,Up to $105B Nvidia credit guarantee,2026-12
+thrive,Thrive Capital,fund,US,Venture/growth firm founded by Josh Kushner,$10B+ fund (Feb 2026),2026-02
+dragoneer,Dragoneer,fund,US,Growth investment firm (founder Marc Stad),Co-led Anthropic Series H,2026-08
+mgx,MGX,sovereign,Gulf,Abu Dhabi AI investment company (founders: Mubadala and G42),$49B AI Fund I closed Jul 2026,2026-10
+a16z,Andreessen Horowitz (a16z),fund,US,Venture firm,$15B+ raised Jan 2026,2026-10
+de-shaw,D. E. Shaw Ventures,fund,US,Investment firm,Co-led $122B round; cheque undisclosed,2026-12
+tpg,TPG,fund,US,Private equity firm,Co-led $122B round; leads DeployCo syndicate,2026-12
+t-rowe,T. Rowe Price,fund,US,Asset manager investing in private AI rounds,In OpenAI and Anthropic rounds,2026-05
+coatue,Coatue Management,fund,US,Tech hedge fund and growth investor,"$4.75B in Anthropic, worth ~$10.5B",2026-11
+openai-deployco,OpenAI Deployment Company,other,US,Majority-owned OpenAI unit that places engineers inside enterprise clients,Over $4B initial capital (May 2026),2026-05
+helion,Helion Energy,other,US,Fusion company backed by Altman with an OpenAI power deal,Altman stake $1.7B (end-2025),2026-12
+maga-inc,MAGA Inc.,other,US,Trump-aligned super PAC,$459.4M received since January 2025,2026-01
+us-government,US federal government,government,US,The US state as shareholder and collector,Paper stake in Intel about $42B (July 2026),2026-12
+us-dod,US Department of War (Defense),government,US,Buyer of frontier AI; Office of Strategic Capital lender,Up to $200M each to four AI labs (2025),2026-12
+stargate,Stargate,other,US,"AI data-centre venture/programme of OpenAI, SoftBank, Oracle and MGX",$500B announced; now an umbrella for leased compute,2026-12
+sequoia,Sequoia Capital,fund,US,Venture firm,~$7B late-stage fund (Apr 2026),2026-05
+blackrock,BlackRock (incl. GIP),fund,US,World's largest asset manager; owns Global Infrastructure Partners and co-founded AIP,~$40B Aligned data-centre buy,2026-07
+blackstone,Blackstone,fund,US,"World's largest alternative asset manager; owns QTS, lends to GPU clouds",Co-led $35B Anthropic chip debt,2026-12
+fidelity,Fidelity (FMR),fund,US,Mutual-fund giant investing in private AI rounds,"In OpenAI, Anthropic and xAI rounds",2026-05
+temasek,Temasek,sovereign,Asia,Singapore state investment company,Portfolio S$518B; AI ~6%,2026-07
+brookfield,Brookfield,fund,Other,Canadian asset manager; AI infrastructure fund,$100B AI infrastructure target,2026-12
+khosla,Khosla Ventures,fund,US,Venture firm; early OpenAI backer,Seeking up to $5.5B (Jul 2026),2026-07
+stripe,Stripe,other,US,Payments company,Altman stake $633M (end-2025),2026-12
+retro-biosciences,Retro Biosciences,other,US,Longevity biotech backed by Altman,Altman stake $258M (end-2025),2026-12
+statsig,Statsig,other,US,Product-testing firm acquired by OpenAI,$1.1B all-stock acquisition,2025-09
+leading-the-future,Leading the Future (super PAC),other,US,Pro-AI-industry super PAC,"$76M raised; $52.3M spent (Nov 23, 2026)",2026-12
+anthropic,Anthropic,lab,US,"Claude maker; public benefit corporation, Nasdaq: ANT since 19 Nov 2026",$93.5B IPO plus $26.0B of private shares (Nov 2026),2026-12
+anthropic-ltbt,Anthropic Long-Term Benefit Trust,other,US,"Body holding Class T stock that elects part, over time a majority, of Anthropic's board",Elects a growing share of Anthropic’s board,2026-12
+dario-amodei,Dario Amodei,person,US,"CEO and co-founder, Anthropic",$17.96M total pay 2025; stake ~237M shares,2026-12
+daniela-amodei,Daniela Amodei,person,US,"President and co-founder, Anthropic",$16.4M total pay 2025; ~238M shares,2026-12
+tom-brown,Tom Brown,person,US,"Co-founder and chief compute officer, Anthropic","~240.8M shares, ~$20B at IPO price",2026-12
+krishna-rao,Krishna Rao,person,US,"CFO, Anthropic",Salary $1.25M from Feb 2026 plus equity,2026-12
+andrej-karpathy,Andrej Karpathy,person,US,Researcher on Anthropic's pre-training team (joined May 2026),OpenAI co-founder hired by Anthropic,2026-12
+public-first-action,Public First Action,other,US,AI-policy advocacy group tied to two super PACs,$40M from Anthropic in 2026,2026-12
+spacex,SpaceX (with xAI),bigtech,US,"Musk-controlled rocket, satellite and AI company; Nasdaq SPCX since June 2026",Musk holds ~84% of votes; IPO raised $85.7B,2026-12
+xai,xAI (SpaceXSI),lab,US,Grok developer; SpaceX's AI division after Feb 2026 merger,Valued $250B in SpaceX merger,2026-12
+gwynne-shotwell,Gwynne Shotwell,person,US,"President and COO, SpaceX",$85.8M total comp 2025 (mostly options),2026-12
+antonio-gracias,Antonio Gracias,person,US,SpaceX director; founder and CEO of Valor Equity Partners,503M SpaceX shares via Valor (6.7%),2026-12
+valor,Valor Equity Partners,fund,US,Chicago investor; SpaceX/xAI shareholder and hardware lessor,~$12.9B owed to it by SpaceX,2026-12
+cursor,Cursor / Anysphere (now Grok Build),lab,US,AI coding tool; SpaceX subsidiary since Aug 2026,Bought by SpaceX for $60B in stock,2026-12
+michael-truell,Michael Truell,person,US,"Cursor co-founder/CEO, now in SpaceX's AI unit",~$2.7B estimated at deal announcement,2026-12
+ssi,Safe Superintelligence,lab,US,Sutskever's lab; no product released,$32B valuation (2025); Nvidia $5B (2026),2026-12
+thinking-machines,Thinking Machines Lab,lab,US,Murati's AI lab,In talks: $5-6B at $40B+ pre-money,2026-12
+mira-murati,Mira Murati,person,US,"CEO and co-founder, Thinking Machines",Runs lab seeking a $40B+ valuation,2026-12
+andrew-tulloch,Andrew Tulloch,person,US,Researcher; left Meta Sep 2026,"Reported $1.5B offer, Meta disputes",2026-12
+reflection,Reflection AI,lab,US,US open-weight model lab,$25B pre-money (2026); Nvidia put in $800M,2026-12
+misha-laskin,Misha Laskin,person,US,"Co-founder and CEO, Reflection AI",Ex-DeepMind; leads $25B-valued lab,2026-12
+mistral,Mistral AI,lab,Europe,French frontier lab,€3B Series D at €21B+ (Sep 2026),2026-12
+arthur-mensch,Arthur Mensch,person,Europe,"Co-founder and CEO, Mistral","~$1.1B estimate, Sep 2025",2026-12
+asml,ASML,supplychain,Europe,Sole supplier of EUV lithography machines,2026 sales guidance EUR44-45B,2026-12
+ami-labs,AMI Labs,lab,Europe,"LeCun's world-model lab, Paris",$1.03B seed (Mar 2026),2026-12
+yann-lecun,Yann LeCun,person,Europe,"Executive chairman, AMI Labs; ex-Meta chief AI scientist",Raised $1.03B seed,2026-12
+world-labs,World Labs,lab,US,"Spatial-AI company, owned by AMD",Bought by AMD for ~$8.2B in stock,2026-12
+fei-fei-li,Fei-Fei Li,person,US,"Executive VP and chief scientist, AMD; founder of World Labs",Sold World Labs to AMD for ~$8.2B,2026-12
+cohere,Cohere,lab,Other,"Canadian enterprise model maker, merging with Germany's Aleph Alpha",Series E up to C$7B at C$35.7B,2026-12
+aidan-gomez,Aidan Gomez,person,Other,"Co-founder and CEO, Cohere",Leading the merger with Germany's Aleph Alpha,2026-12
+schwarz-group,Schwarz Group,other,Europe,German retail group (Lidl); lead Cohere backer,~€500M into Cohere Series E,2026-12
+scale-ai,Scale AI,lab,US,Data-labelling and AI services firm; 49% owned by Meta,Meta paid $14.3B for 49% (non-voting),2026-12
+alexandr-wang,Alexandr Wang,person,US,Leads AI at Meta Superintelligence Labs; Scale AI founder,Leaked: $100-150M equity over 5 years,2026-12
+meta,Meta Platforms,bigtech,US,Facebook/Instagram owner; Meta Superintelligence Labs,2026 capex $135-145B; Zuckerberg 60.8% of votes,2026-12
+perplexity,Perplexity,lab,US,AI answer engine,$35B valuation (Dec 2026),2026-12
+aravind-srinivas,Aravind Srinivas,person,US,"Co-founder and CEO, Perplexity",Company at $35B,2026-12
+cognition,Cognition,lab,US,Devin coding-agent maker,$3B+ raised at $78B (Dec 2026),2026-12
+scott-wu,Scott Wu,person,US,"Co-founder and CEO, Cognition",Company tripled to $78B since May,2026-12
+harvey,Harvey,lab,US,Legal AI company,$550M at $15.5B (Sep 2026),2026-12
+sierra,Sierra,lab,US,Customer-service AI agents,$1.75B at $30B (Nov 2026),2026-12
+figure,Figure,lab,US,Humanoid robot maker,$39B valuation (Sep 2025),2026-12
+brett-adcock,Brett Adcock,person,US,"Founder and CEO, Figure",Company at $39B; stake not sourced,2026-12
+physical-intelligence,Physical Intelligence,lab,US,Robot foundation-model lab,$1.5B+ at $20.6B (Dec 2026),2026-12
+black-forest-labs,Black Forest Labs,lab,Europe,German image-model maker (FLUX),$300M at $3.25B (Dec 2025),2026-12
+elevenlabs,ElevenLabs,lab,Europe,Voice AI company,$22B in $300M staff share sale,2026-12
+databricks,Databricks,lab,US,"Data and AI platform, private",$4B at $236B (Dec 2026),2026-12
+ali-ghodsi,Ali Ghodsi,person,US,"Co-founder and CEO, Databricks",Runs $236B private company,2026-12
+palantir,Palantir,bigtech,US,"Government and enterprise AI software, listed","Q3 2026 revenue $2.31B, up 96%",2026-12
+alex-karp,Alex Karp,person,US,"Co-founder and CEO, Palantir",Sold $86M of stock on 20 Aug 2026,2026-12
+peter-thiel,Peter Thiel,person,US,"Co-founder & partner, Founders Fund; Palantir chairman",Forbes list est. $28.4B,2026-03
+hugging-face,Hugging Face,lab,Europe,Open-model hub; agreed sale to Nvidia,Nvidia buying it for $11.9B,2026-12
+clement-delangue,Clement Delangue,person,Europe,"Co-founder and CEO, Hugging Face",Selling to Nvidia for $11.9B,2026-12
+andrew-feldman,Andrew Feldman,person,US,"Co-founder and CEO, Cerebras",~$1.9B stake at IPO price,2026-12
+groq,Groq,chip,US,AI inference cloud; licensed chip tech to Nvidia,$17B Nvidia deal; now valued at $3.5B,2026-12
+jonathan-ross,Jonathan Ross,person,US,"Groq founder, moved to Nvidia",Left with Nvidia licence deal,2026-12
+disruptive,Disruptive,fund,US,Alex Davis's firm; Groq lead investor,Led Groq's $650M and $350M rounds,2026-12
+prometheus,Prometheus,lab,US,Bezos and Vik Bajaj's physical-engineering AI company,$12B Series B at $41B (Jun 2026),2026-12
+jeff-bezos,Jeff Bezos,person,US,"Founder and Executive Chair, Amazon",8.8% of Amazon,2026-12
+altimeter,Altimeter Capital,fund,US,Tech crossover fund,Led Anthropic Series H,2026-12
+google-deepmind,Google DeepMind,lab,US,"Alphabet's AI lab, maker of Gemini",Run by Koray Kavukcuoglu since Aug 2026,2026-12
+apple,Apple,bigtech,US,iPhone maker; rents Google's Gemini for Siri,FY2026 capex just $9.0B,2026-12
+tesla,Tesla,bigtech,US,"EVs, robotaxi, Optimus, in-house AI chips",2026 capex cut to about $20B,2026-12
+ibm,IBM,bigtech,US,"Enterprise software, mainframes, consulting, watsonx AI",Bought Confluent for ~$11B (Mar 2026),2026-12
+salesforce,Salesforce,bigtech,US,CRM software; early Anthropic investor,$25B debt-funded buyback (Mar 2026),2026-12
+inflection,Inflection AI,lab,US,Startup whose founders and staff moved to Microsoft,$650M from Microsoft (2024),2026-12
+character-ai,Character.AI,lab,US,Chatbot startup licensed by Google,~$2.7B Google deal (2024),2026-12
+windsurf,Windsurf,lab,US,AI coding startup,$2.4B Google licence-and-hire (2025),2026-12
+adept,Adept,lab,US,Agent startup whose founders moved to Amazon,Founders hired by Amazon (2024),2026-12
+covariant,Covariant,lab,US,Robotics AI startup,Alleged $380M Amazon licence,2026-12
+manus,Manus (Butterfly Effect),lab,China,AI agent firm; Meta deal unwound on China's order,Bought back at ~$2bn; then raised $500M+,2026-12
+tsmc,TSMC (台積電),chip,Taiwan,World's largest contract chipmaker,"$46.7B of sales in Q3 2026, 68% from high-performance chips",2026-12
+samsung,Samsung Electronics,chip,Korea,Largest memory maker; foundry and devices,KRW107.4T operating profit in Q3 2026,2026-12
+marvell,Marvell,chip,US,Custom silicon designer,Makes some Amazon chips,2026-12
+mediatek,MediaTek (聯發科),chip,Taiwan,Chip designer; AI accelerator ASICs,2027 AI ASIC target about $16B,2026-12
+blue-owl,Blue Owl,fund,US,Private credit and real assets; Hyperion and Abilene,Four $10B+ data-center deals,2026-12
+pimco,Pimco,fund,US,Bond manager; anchor buyer of data-center debt,"Bought ~$28B of Meta and Oracle debt, then sold about half",2026-12
+berkshire-hathaway,Berkshire Hathaway,fund,US,Buffett-built conglomerate,$10B into Alphabet's AI raise,2026-12
+vanguard,Vanguard,fund,US,Index-fund giant,Top outside holder across Big Tech,2026-12
+state-street,State Street,bank,US,Custodian and index-fund manager,6% of Salesforce and IBM,2026-12
+constellation,Constellation,other,US,Largest US nuclear operator,"Microsoft, Meta 20-year deals",2026-12
+talen,Talen Energy,other,US,Pennsylvania power producer,"1,920MW to Amazon to 2042",2026-12
+bloom,Bloom Energy,other,US,Fuel-cell maker powering AI sites,$25B Brookfield framework,2026-12
+larry-page,Larry Page,person,US,"Google co-founder, Alphabet director",27.4% of Alphabet voting power,2026-12
+sergey-brin,Sergey Brin,person,US,"Google co-founder, Alphabet director",25.3% of Alphabet voting power,2026-12
+sundar-pichai,Sundar Pichai,person,US,"CEO, Alphabet and Google",$10.9M reported 2025 pay; up to $692M new award,2026-12
+anat-ashkenazi,Anat Ashkenazi,person,US,"CFO, Alphabet","$31.3M total pay, 2025",2026-12
+demis-hassabis,Demis Hassabis,person,Europe,"Chair of Google DeepMind, Alphabet chief scientist, Isomorphic Labs CEO",Pay not disclosed,2026-12
+koray-kavukcuoglu,Koray Kavukcuoglu,person,Europe,"SVP, leads Google DeepMind",Pay not disclosed,2026-12
+noam-shazeer,Noam Shazeer,person,US,"AI architecture research lead, OpenAI (ex-Gemini co-lead)",Made hundreds of millions on Google deal,2026-12
+varun-mohan,Varun Mohan,person,US,"Ex-Windsurf CEO, joined Google DeepMind",Personal share of $2.4B not disclosed,2026-12
+satya-nadella,Satya Nadella,person,US,"Chairman and CEO, Microsoft","$90.6M total pay, FY2026",2026-12
+amy-hood,Amy Hood,person,US,"CFO, Microsoft","$33.7M total pay, FY2026",2026-12
+mustafa-suleyman,Mustafa Suleyman,person,US,"CEO, Microsoft AI",Pay not disclosed,2026-12
+mark-zuckerberg,Mark Zuckerberg,person,US,"Founder, Chairman and CEO, Meta",60.8% of Meta's votes; $1 salary,2026-12
+susan-li,Susan Li,person,US,"CFO, Meta",$20.1M pay 2025; options up to ~$787M,2026-12
+andrew-bosworth,Andrew Bosworth,person,US,"CTO, Meta",$22.0M pay 2025; grant up to ~$921M,2026-12
+nat-friedman,Nat Friedman,person,US,"Leader in Meta Superintelligence Labs, ex-GitHub CEO",Meta bought into the NFDG fund,2026-12
+daniel-gross,Daniel Gross,person,US,Co-leads Meta Compute; SSI co-founder; former NFDG investor,Meta bought into the NFDG fund,2026-10
+ruoming-pang,Ruoming Pang,person,US,"AI researcher at OpenAI (ex-Apple, ex-Meta)",$200M+ Meta package reported; left in 7 months,2026-12
+matt-deitke,Matt Deitke,person,US,"AI researcher, Meta Superintelligence Labs",~$250M over four years reported,2026-12
+andy-jassy,Andy Jassy,person,US,"President and CEO, Amazon","$2.07M reported pay, 2025",2026-12
+peter-desantis,Peter DeSantis,person,US,Leads Amazon's AGI models and custom-chip organisation,Pay not disclosed,2026-12
+tim-cook,Tim Cook,person,US,"Executive Chairman, Apple (CEO until Sep 2026)","$74.3M total pay, FY2025",2026-12
+john-ternus,John Ternus,person,US,"CEO, Apple since 1 Sep 2026",CEO pay not yet in a proxy table,2026-12
+amar-subramanya,Amar Subramanya,person,US,"VP of AI, Apple",Pay not disclosed,2026-12
+larry-ellison,Larry Ellison,person,US,"Executive Chair and CTO, Oracle",38.2% of Oracle; $131.0M FY26 pay,2026-12
+clay-magouyrk,Clay Magouyrk,person,US,"Co-CEO, Oracle",$627.5M reported FY2026 pay,2026-12
+mike-sicilia,Mike Sicilia,person,US,"Co-CEO, Oracle",$256.6M reported FY2026 pay,2026-12
+arvind-krishna,Arvind Krishna,person,US,"Chairman and CEO, IBM","$38.0M total pay, 2025",2026-12
+marc-benioff,Marc Benioff,person,US,"Chair and CEO, Salesforce","$49.4M total pay, FY2026",2026-12
+nextera,NextEra Energy,other,US,US power producer,Restarting Iowa nuclear plant for Google,2026-12
+jensen-huang,Jensen Huang,person,US,"Founder, President and CEO of Nvidia (reinstated Nov 2026)",3.58% of Nvidia; salary cut to $1 (Dec 2026),2026-12
+colette-kress,Colette Kress,person,US,EVP and CFO of Nvidia; interim CEO in Nov 2026,$14.3M pay FY2026; $35M new RSUs Dec 2026,2026-12
+mark-stevens,Mark Stevens,person,US,Nvidia director,"About $1.39B of Nvidia shares sold, Mar-Sep 2026",2026-12
+poolside,Poolside,lab,US,AI coding-model lab that licensed technology to Nvidia,$3.9B still accrued by Nvidia (Oct 2026),2026-12
+nokia,Nokia,supplychain,Europe,Finnish telecom-equipment maker; AI-RAN partner,$1B from Nvidia,2026-12
+lumentum,Lumentum,supplychain,US,Laser and optics supplier for AI data centers,$2B from Nvidia,2026-12
+coherent,Coherent,supplychain,US,Laser and optics supplier for AI data centers,$2B from Nvidia,2026-12
+lisa-su,Lisa Su,person,US,Chair and CEO of AMD,"$55.2M total pay, 2025",2026-12
+hock-tan,Hock Tan,person,US,President and CEO of Broadcom,"$205.3M total pay, FY2025",2026-12
+matt-murphy,Matt Murphy,person,US,Chairman and CEO of Marvell,"$25.1M total pay, FY2026",2026-12
+arm,Arm,chip,Europe,"UK CPU architecture licensor, majority-owned by SoftBank",86.4% owned by SoftBank,2026-12
+rene-haas,Rene Haas,person,US,CEO of Arm; Vice Chairman of SoftBank Group from Dec 2026,"$60.6M total remuneration, FY2026",2026-12
+intel,Intel,chip,US,US chipmaker and foundry; US government is a shareholder,$20B share sale at $95 (Aug 2026),2026-12
+lip-bu-tan,Lip-Bu Tan,person,US,CEO of Intel,"$93M reported total pay, 2025",2026-12
+qualcomm,Qualcomm,chip,US,Mobile chip leader expanding into AI data centers,FY2026 revenue $43.1B,2026-12
+cristiano-amon,Cristiano Amon,person,US,President and CEO of Qualcomm,"$29.7M total pay, FY2025",2026-12
+micron,Micron,chip,US,"US memory maker (DRAM, HBM, NAND)",$63.6B revenue in one quarter (to 3 Dec 2026),2026-12
+sanjay-mehrotra,Sanjay Mehrotra,person,US,"Chairman, President and CEO of Micron","$39.7M total pay, FY2026",2026-12
+sk-hynix,SK Hynix,chip,Korea,Lead supplier of HBM memory for AI chips,KRW83.3T operating profit in Q3 2026,2026-12
+kwak-noh-jung,Kwak Noh-jung,person,Korea,CEO of SK Hynix,KRW26.1B received in H1 2026,2026-12
+sk-group,SK Group (SK Inc / SK Square),other,Korea,Holding chain controlling SK Hynix,~20% of SK Hynix via SK Square,2026-12
+chey-tae-won,Chey Tae-won,person,Korea,Chairman of SK Group,~15.5% of SK Inc after 2026 share sale,2026-12
+lee-jae-yong,Lee Jae-yong,person,Korea,Executive Chairman of Samsung Electronics,~$315M dividend for one quarter; no salary,2026-12
+jun-young-hyun,Jun Young-hyun,person,Korea,Head of Samsung chip (Device Solutions) division,~KRW2.4B pay in H1 2026,2026-12
+kioxia,Kioxia,chip,Japan,Japanese NAND flash maker,"Chairman paid JPY4.43B, up ~15-fold",2026-12
+stacy-smith,Stacy Smith,person,Japan,Executive Chairman of Kioxia,"JPY4.43B pay, year to Mar 2026",2026-12
+sandisk,SanDisk,chip,US,NAND flash maker,FY2026 revenue $20.2B (+175%),2026-12
+david-goeckeler,David Goeckeler,person,US,CEO of SanDisk,"$15.2M total pay, FY2026",2026-12
+christophe-fouquet,Christophe Fouquet,person,Europe,President and CEO of ASML,"EUR7.0M total remuneration, 2025",2026-12
+zeiss,Zeiss,supplychain,Europe,Foundation-owned German optics group; makes ASML EUV optics,"Chip-optics revenue EUR6.1B, FY2025/26",2026-12
+andreas-pecher,Andreas Pecher,person,Europe,President and CEO of the Zeiss Group,Pay: not sourced,2026-12
+applied-materials,Applied Materials,supplychain,US,Largest US chipmaking-equipment maker,$252.5M export-violation penalty (2026),2026-12
+gary-dickerson,Gary Dickerson,person,US,CEO of Applied Materials,"~$29.6M total pay, FY2025",2026-12
+lam-research,Lam Research,supplychain,US,Etch and deposition equipment maker,"China 34% of revenue, Mar 2026 quarter",2026-12
+tim-archer,Tim Archer,person,US,President and CEO of Lam Research,"~$40.4M total pay, FY2026",2026-12
+kla,KLA,supplychain,US,Chip inspection and metrology equipment maker,China guided mid-to-high 20s% for 2026,2026-12
+rick-wallace,Rick Wallace,person,US,President and CEO of KLA,"$30M total pay, FY2026",2026-12
+tokyo-electron,Tokyo Electron,supplychain,Japan,Japan largest chip-equipment maker,"China 34.1% of sales, FY to Mar 2026",2026-12
+synopsys,Synopsys,supplychain,US,Chip-design software and IP,$2B Nvidia stake purchase,2026-12
+sassine-ghazi,Sassine Ghazi,person,US,President and CEO of Synopsys,"$19.6M total pay, FY2025",2026-12
+cadence,Cadence,supplychain,US,Chip-design software,China 16% of Q3 2026 revenue,2026-12
+anirudh-devgan,Anirudh Devgan,person,US,President and CEO of Cadence,"$56.7M total pay, 2025",2026-12
+vertiv,Vertiv,supplychain,US,Power and cooling gear for AI data centers,$15B backlog at end-2025,2026-12
+giordano-albertazzi,Giordano Albertazzi,person,US,CEO of Vertiv,"~$18.3M total pay, 2025",2026-12
+arista,Arista Networks,chip,US,AI data-center networking supplier,Two customers = 42% of 2025 revenue,2026-12
+jayshree-ullal,Jayshree Ullal,person,US,Chairperson and CEO of Arista,29.3M shares (2.3%); $2.9M pay 2025,2026-12
+andy-bechtolsheim,Andy Bechtolsheim,person,US,Arista co-founder; largest shareholder via family trust,14.6% of Arista,2026-12
+rapidus,Rapidus,chip,Japan,State-backed 2nm foundry start-up in Hokkaido,Gov support over JPY2.3T,2026-12
+atsuyoshi-koike,Atsuyoshi Koike,person,Japan,President and CEO of Rapidus,Pay: not disclosed,2026-12
+tsmc-arizona,TSMC Arizona / US build-out,supplychain,US,TSMC's US fabs and packaging,$265B announced US investment,2026-12
+cc-wei,C.C. Wei (魏哲家),person,Taiwan,"Chairman and CEO, TSMC",NT$2.42B (~$78M) paid for 2025,2026-12
+lai-ching-te,Lai Ching-te (賴清德),person,Taiwan,President of Taiwan,Launched 10-year US$100B compute plan,2026-12
+cho-jung-tai,Cho Jung-tai (卓榮泰),person,Taiwan,"Premier, Executive Yuan",Runs NT$ AI budget; reshuffle talk,2026-12
+cheng-li-chiun,Cheng Li-chiun (鄭麗君),person,Taiwan,Vice Premier; US trade negotiator,Negotiated $250B investment pledge,2026-12
+kung-ming-hsin,Kung Ming-hsin (龔明鑫),person,Taiwan,Minister of Economic Affairs,Handles firms' US investment plans,2026-12
+yeh-chun-hsien,Yeh Chun-hsien (葉俊顯),person,Taiwan,"Minister, National Development Council; NDF seat on TSMC board",Planning a sovereign wealth fund,2026-12
+wu-cheng-wen,Wu Cheng-wen (吳誠文),person,Taiwan,"Minister, National Science and Technology Council",Science parks and AI compute planning,2026-12
+taiwan-government,Taiwan government (Executive Yuan),government,Taiwan,"Industrial, trade and AI policy",US$100B / 10-year compute target,2026-12
+taiwan-ndf,National Development Fund (國發基金),sovereign,Taiwan,State investment fund under Executive Yuan,Owns 6.38% of TSMC,2026-12
+taiwan-labor-pension,New Labor Pension Fund (勞動基金),sovereign,Taiwan,State-run pension fund,1.20% of TSMC,2026-12
+norges-bank,Norway Government Pension Fund (NBIM),sovereign,Europe,"World's largest sovereign fund, managed by Norges Bank",Nvidia is its largest holding,2026-08
+tw-credit-guarantee,National Financing Guarantee Mechanism,fund,Taiwan,Credit guarantees for Taiwan firms investing in US,US$1.375B first tranche,2026-12
+foxconn,Foxconn / Hon Hai (鴻海),supplychain,Taiwan,World's largest electronics and AI server maker,Q3 2026 NT$3.02T; cloud/AI 54%,2026-12
+young-liu,Young Liu (劉揚偉),person,Taiwan,"Chairman, Hon Hai",Sees AI/cloud above 60% in 3-5 years,2026-12
+terry-gou,Terry Gou (郭台銘),person,Taiwan,"Founder and major shareholder, Hon Hai",About 12% of Hon Hai,2026-12
+quanta,Quanta Computer (廣達),supplychain,Taiwan,AI server ODM,Q3 2026 revenue about NT$1.12T,2026-12
+barry-lam,Barry Lam (林百里),person,Taiwan,"Founder and chairman, Quanta",About 26% of Quanta,2026-12
+wistron,Wistron (緯創),supplychain,Taiwan,AI server and GPU board maker; Wiwynn parent,Q3 2026 about NT$1.15T; servers 83%,2026-12
+simon-lin,Simon Lin (林憲銘),person,Taiwan,"Chairman, Wistron",Sees 4-10x more AI growth,2026-12
+wiwynn,Wiwynn (緯穎),supplychain,Taiwan,Hyperscaler server maker (Wistron subsidiary),3 customers = 96% of 2025 sales,2026-12
+emily-hong,Emily Hong (洪麗甯),person,Taiwan,"Chair, Wiwynn",Re-elected chair May 2026,2026-12
+inventec,Inventec (英業達),supplychain,Taiwan,Server and notebook ODM,Q3 2026 revenue NT$272.1B,2026-12
+pegatron,Pegatron (和碩),supplychain,Taiwan,Electronics ODM moving into AI servers,September 2026 sales over NT$200B,2026-12
+gigabyte,Gigabyte (技嘉),supplychain,Taiwan,AI server and PC maker,AI servers 78% of 2026 revenue,2026-12
+asus,ASUS (華碩),supplychain,Taiwan,PC and AI server maker,Record Q3 2026 revenue NT$258.8B,2026-12
+tsai-ming-kai,Tsai Ming-kai (蔡明介),person,Taiwan,"Chairman, MediaTek",Chairs the AI ASIC pivot company,2026-12
+rick-tsai,Rick Tsai (蔡力行),person,Taiwan,"Vice chairman and CEO, MediaTek",Leads push into AI ASICs,2026-12
+ase,ASE Technology (日月光投控),supplychain,Taiwan,World's largest chip packaging and test firm,2026 advanced packaging over $4B,2026-12
+jason-chang,Jason Chang (張虔生),person,Taiwan,"Chairman, ASE Technology Holding",$22.4B with Richard Chang (estimate),2026-12
+kyec,King Yuan Electronics (京元電),supplychain,Taiwan,AI chip testing house,Nvidia prepays for US test capacity,2026-12
+delta-electronics,Delta Electronics (台達電),supplychain,Taiwan,AI data center power and cooling,AI about half of 2026 sales,2026-12
+cheng-ping,Ping Cheng (鄭平),person,Taiwan,"Chairman, Delta Electronics",Leads Delta's AI power push,2026-12
+umc,UMC (聯電),chip,Taiwan,Second-largest Taiwan foundry,Q3 2026 NT$74.24B,2026-12
+globalwafers,GlobalWafers (環球晶),supplychain,Taiwan,"Silicon wafer maker, chaired by Doris Hsu (徐秀蘭)",Micron to buy $500M bond,2026-12
+unimicron,Unimicron (欣興),supplychain,Taiwan,ABF substrate and PCB maker,AI/HPC over 60% of H1 2026 sales,2026-12
+accton,Accton (智邦),supplychain,Taiwan,AI data center switches and accelerator modules,Q3 2026 NT$120.74B,2026-12
+alchip,Alchip (世芯),chip,Taiwan,AI ASIC design service firm,Q3 2026 revenue $819.3M,2026-12
+guc,Global Unichip (創意),chip,Taiwan,ASIC design firm; TSMC is top shareholder,Q3 2026 revenue NT$18.75B,2026-12
+aspeed,ASPEED (信驊),chip,Taiwan,Top maker of server management chips (BMC),Q3 2026 revenue about NT$4.79B,2026-12
+powerchip,Powerchip / PSMC (力積電),chip,Taiwan,Foundry; sold Tongluo fab to Micron,$1.8B fab sale to Micron,2026-12
+nanya,Nanya Technology (南亞科),chip,Taiwan,DRAM maker,$2.5B from four strategic buyers,2026-12
+king-slide,King Slide (川湖),supplychain,Taiwan,AI server rail maker,Q3 2026 revenue NT$17.3B,2026-12
+chroma,Chroma ATE (致茂),supplychain,Taiwan,Test equipment for AI chips and power,Q3 2026 revenue NT$17.9B,2026-12
+avc,AVC (奇鋐),supplychain,Taiwan,AI server liquid cooling,Q3 2026 revenue NT$59.09B,2026-12
+auras,Auras (雙鴻),supplychain,Taiwan,Server cooling maker,Q3 2026 revenue NT$9.2-9.8B (reports differ),2026-12
+fubon-group,Fubon group (蔡明忠、蔡明興),fund,Taiwan,Tsai family financial and telecom group,Up to NT$28.5B into AI data centers,2026-12
+fubon-compute,Fubon Intelligent Computing (富邦智能運算),cloud,Taiwan,New AI data center company,80MW AI data center in Yilan,2026-12
+formosa-plastics,Formosa Plastics group (台塑),other,Taiwan,Petrochemical group investing in AI compute,14.5% of Fubon compute venture,2026-12
+cisco,Cisco,bigtech,US,US networking company,About NT$16B into Nanya,2026-12
+deepseek,DeepSeek,lab,China,"Hangzhou frontier model lab, controlled by Liang Wenfeng",~RMB100bn second round; ~RMB615.5bn post-money (reported),2026-12
+liang-wenfeng,Liang Wenfeng,person,China,Founder and controller of DeepSeek and High-Flyer,~67% of DeepSeek; ~$55bn net worth (Bloomberg est.),2026-12
+high-flyer,High-Flyer (Huanfang Quant),fund,China,Liang's quant hedge fund; originally funded DeepSeek,2025 average fund return about 57% (industry data),2026-01
+catl,CATL,supplychain,China,Battery maker; large DeepSeek investor,RMB5bn into DeepSeek's first round (reported),2026-11
+national-ai-fund,National AI Industry Investment Fund,fund,China,"60bn-yuan state AI fund in Shanghai Xuhui, managed by Guozhi Investment",60.06bn yuan registered; invested in DeepSeek in 2026,2026-12
+china-big-fund,Big Fund I (National IC Industry Investment Fund),fund,China,"China's first national chip fund (2014), about 98.7bn-yuan registered","MOF about 36.7%, CDB 22.3%, China Tobacco 11.1% (reported)",2026-12
+china-mobile,China Mobile,cloud,China,State telecom carrier and big compute buyer,136.6bn yuan 2026 capex guidance,2026-12
+citic-securities,CITIC Securities,bank,China,State-linked broker; DeepSeek second-round investor,Holds 7.65% of DeepSeek's new investor vehicle,2026-12
+monolith,Monolith,fund,China,"China VC; early Moonshot backer, DeepSeek investor",7.17% of DeepSeek's round-two vehicle,2026-12
+jd,JD.com,bigtech,China,E-commerce group; DeepSeek and embodied-AI investor,~RMB3bn into DeepSeek round one (reported),2026-12
+netease,NetEase,bigtech,China,Games/internet group; DeepSeek investor,~RMB3bn into DeepSeek round one (reported),2026-07
+idg-capital,IDG Capital,fund,China,China-focused VC firm,"Co-led Manus $500M+ round, Oct 2026",2026-12
+zhipu,"Zhipu / Z.ai (Knowledge Atlas, 2513.HK)",lab,China,Tsinghua spin-off LLM maker; HK-listed 8 Jan 2026,2025 loss RMB4.72bn; raised ~$4bn in a July placement,2026-12
+tang-jie,Tang Jie,person,China,"Zhipu founder, Chief Scientist; Tsinghua professor",6.02% direct Zhipu stake; Hurun RMB27.5bn,2026-12
+liu-debing,Liu Debing,person,China,"Zhipu chairman, executive director",RMB157.1m pay in 2025 (mostly share-based),2026-12
+zhang-peng,Zhang Peng,person,China,Zhipu CEO,RMB68.4m pay in 2025 (mostly share-based),2026-12
+legend-capital,Legend Capital (Junlian),fund,China,"China VC, affiliate of Legend",6.08% of Zhipu,2026-04
+ant-group,Ant Group,bigtech,China,Fintech affiliate of Alibaba (Alibaba owns 33%),3.61% of Zhipu,2026-04
+capital-today,Capital Today (Xu Xin),fund,China,China VC,2.55% of Zhipu,2026-04
+tsinghua-asset,Tsinghua University asset companies,other,China,State university holding arm,3.48% of Zhipu,2026-04
+prosperity7,Prosperity7 (Aramco Ventures),fund,Gulf,Saudi Aramco's venture fund,Joined Zhipu's ~$400M round (2024),2024-06
+minimax,MiniMax (0100.HK),lab,China,Shanghai multimodal model maker; HK-listed Jan 2026,"H1 2026: $116.6M revenue, $358M IFRS loss",2026-12
+yan-junjie,Yan Junjie,person,China,"MiniMax founder, chairman, CEO",22.65% holder; says no salary until human-level AI,2026-12
+yun-yeyi,Yun Yeyi,person,China,MiniMax executive director,3.10% of MiniMax,2026-08
+mihoyo,miHoYo,other,China,Shanghai game developer; MiniMax backer,6.4% of MiniMax at IPO,2026-01
+adia,Abu Dhabi Investment Authority,sovereign,Gulf,Abu Dhabi's largest sovereign wealth fund,~$1.2B AI spend in 2025 (tally),2026-01
+hillhouse,Hillhouse,fund,China,Zhang Lei's Asia investment firm,Pre-IPO backer of MiniMax,2026-01
+moonshot,Moonshot AI (Kimi),lab,China,Beijing lab behind Kimi; preparing HK IPO,~$50bn valuation in final pre-IPO round (reported),2026-12
+yang-zhilin,Yang Zhilin,person,China,"Moonshot founder, chairman, CEO",Stake not yet public (no prospectus),2026-12
+stepfun,StepFun,lab,China,Shanghai model lab; HK IPO reportedly paused,~$2.5bn pre-IPO round reported; IPO reportedly paused,2026-12
+yin-qi,Yin Qi,person,China,StepFun chairman (since Jan 2026); Megvii co-founder,Took StepFun chair as RMB5bn round closed,2026-01
+jiang-daxin,Jiang Daxin,person,China,StepFun founder and CEO; ex-Microsoft VP,Stake not disclosed,2026-05
+01ai,01.AI,lab,China,"Kai-Fu Lee's company, now enterprise AI",Hundreds of millions of RMB from Hangzhou state investors,2026-12
+kai-fu-lee,Kai-Fu Lee,person,China,Founder and CEO of 01.AI,Targets 2027 Hong Kong listing for 01.AI,2026-12
+hangzhou-government,Hangzhou state investors,government,China,City and district state capital,State money into 01.AI,2026-10
+baichuan,Baichuan Intelligence,lab,China,"Wang Xiaochuan's lab, now medical AI",~$700M Series A at over $2.7B (2024),2026-12
+wang-xiaochuan,Wang Xiaochuan,person,China,Founder-CEO of Baichuan; ex-Sogou CEO,Floated a 2027 IPO,2026-12
+modelbest,ModelBest,lab,China,Tsinghua-linked on-device model maker,Over RMB5bn raised H1 2026; value over RMB20bn,2026-07
+china-telecom,China Telecom,other,China,State telecom carrier,Led a ModelBest round in early 2026,2026-04
+xiao-hong,Xiao Hong,person,China,Founder of Manus / Butterfly Effect,Sold to Meta; deal later ordered unwound,2026-08
+boyu,Boyu Capital,fund,China,China private equity firm,Co-led Manus $500M+ round,2026-10
+china-government,Chinese central government (State Council),government,China,"Central government: industrial subsidies, chip import rules, procurement rules",Weighed $28-70B new chip incentive package (Dec 2025),2025-12
+bytedance,ByteDance,bigtech,China,"Private owner of Douyin, Doubao, TikTok",~$400bn buyback mark; 2026 capex $30bn-70bn in press,2026-12
+zhang-yiming,Zhang Yiming,person,China,ByteDance co-founder and controlling shareholder,"~$105bn net worth (Bloomberg est., Sep 2026)",2026-12
+liang-rubo,Liang Rubo,person,China,ByteDance co-founder and CEO; now heads Seed directly,Took direct charge of Seed AI in Dec 2026,2026-12
+wu-yonghui,Wu Yonghui,person,China,Senior ByteDance Seed research leader (ex-Google),Reports to Liang Rubo after Dec 2026 reshuffle,2026-12
+guo-daya,Guo Daya,person,China,Researcher who moved from DeepSeek to ByteDance,~RMB100m/yr package reported; ByteDance denied it,2026-04
+tiktok-usds,TikTok USDS Joint Venture,other,US,US TikTok joint venture formed Jan 2026,"Oracle, Silver Lake, MGX 15% each; ByteDance under 20%",2026-01
+silver-lake,Silver Lake,fund,US,US private equity firm,15% of TikTok US JV,2026-01
+alibaba,Alibaba Group,bigtech,China,E-commerce/cloud giant; maker of Qwen; investor in labs,RMB126bn capex in FY to Mar 2026,2026-12
+eddie-wu,Eddie Wu (Wu Yongming),person,China,Alibaba CEO; heads Alibaba Token Hub,RMB495.4M (~$71M) for the year to March 2026,2026-12
+joe-tsai,Joe Tsai,person,China,Alibaba chairman,RMB42.3m pay; ~1.43% of Alibaba,2026-12
+zhou-jingren,Zhou Jingren,person,China,Alibaba chief AI architect (April 2026); title may have changed since,Led Tongyi after Qwen lead quit (2026),2026-04
+lin-junyang,Lin Junyang,person,China,Former Qwen tech lead (left March 2026),"Resigned from Qwen, March 2026",2026-03
+tencent,Tencent,bigtech,China,WeChat owner; Hunyuan models; broad lab investor,RMB79.2bn capex 2025; ~RMB65bn cash capex Q3 2026,2026-12
+pony-ma,Pony Ma (Ma Huateng),person,China,"Tencent co-founder, chairman, CEO",RMB48.5m pay 2025; 8.82% of Tencent,2026-12
+martin-lau,Martin Lau (Lau Chi Ping),person,China,Tencent president,Individual pay not disclosed (not a director),2026-12
+yao-shunyu,Yao Shunyu,person,China,Tencent chief AI scientist; leads Hunyuan models,Rumoured RMB100m+ pay: Tencent denied it,2026-12
+prosus,Prosus / Naspers (via MIH),fund,Europe,Dutch-South African holding; top Tencent holder,22.80% of Tencent,2026-12
+baidu,Baidu,bigtech,China,Search/AI company; maker of Ernie; owns Kunlunxin,Robin Li has 59.9% of votes,2026-12
+robin-li,Robin Li (Li Yanhong),person,China,"Baidu co-founder, chairman, CEO",18.6% economic stake; 59.9% voting power,2026-01
+kunlunxin,Kunlunxin,chip,China,Baidu's AI chip unit; Hong Kong and STAR listings in preparation,Listing valuation target reported at $50B,2026-12
+xiaomi,Xiaomi,bigtech,China,Phones/EVs; MiMo models,Pledged at least RMB60bn for AI over 3 years,2026-12
+lei-jun,Lei Jun,person,China,"Xiaomi founder, chairman, CEO; Shunwei co-founder",61.0% of Xiaomi voting rights,2026-12
+luo-fuli,Luo Fuli,person,China,Head of Xiaomi MiMo; ex-DeepSeek researcher,Leads MiMo; pay not disclosed,2026-12
+shunwei,Shunwei Capital,fund,China,VC co-founded by Lei Jun,Early Unitree investor; large exit,2026-12
+meituan,Meituan,bigtech,China,Delivery/local services; AI and robotics investor,Led Moonshot's ~$2bn round; 3.86% of Zhipu,2026-12
+wang-xing,Wang Xing,person,China,"Meituan founder, chairman, CEO",RMB5.3m pay 2025; 45.3% of votes,2026-12
+huawei,Huawei,bigtech,China,Unlisted employee-owned telecom/AI chip maker,RMB192.3bn R&D in 2025 (21.8% of revenue),2026-12
+ren-zhengfei,Ren Zhengfei,person,China,Huawei founder and director,Nearly 0.59% of Huawei,2025-12
+meng-wanzhou,Meng Wanzhou,person,China,Huawei deputy chair; a rotating chair,Rotating chair named in 2025 report,2026-03
+huawei-union,Huawei employee union (shareholding scheme),other,China,Legal holder of almost all Huawei equity for staff,"169,054 participants",2025-12
+cambricon,Cambricon,chip,China,STAR-listed AI accelerator designer,9.53bn yuan revenue in first nine months of 2026,2026-12
+iflytek,iFlytek,bigtech,China,Hefei voice/LLM company (Spark),China Mobile 9.65%; 9M 2026 adjusted loss RMB763m,2026-12
+liu-qingfeng,Liu Qingfeng,person,China,iFlytek founder and chairman,RMB4.1m actually paid for 2025,2026-12
+sensetime,SenseTime (0020.HK),lab,China,Computer vision/GenAI company,2025 loss RMB1.78bn; H1 2026 profit (first),2026-12
+xu-li,Xu Li,person,China,SenseTime executive chairman and CEO,RMB3.7m pay 2025; 600m unvested RSUs,2025-12
+unitree,Unitree (688836.SS),other,China,Hangzhou humanoid/quadruped robot maker; listed Aug 2026,STAR IPO at ~RMB61bn; shares jumped on debut,2026-12
+wang-xingxing,Wang Xingxing,person,China,"Unitree founder, chairman, CEO",21.4% direct; Hurun RMB69.5bn,2026-12
+agibot,AgiBot (Zhiyuan),other,China,Shanghai humanoid robot maker,Going public via control of a listed company,2026-12
+galbot,Galbot,other,China,Beijing humanoid robot maker,Valued at RMB20bn+ (tracker estimate),2026-12
+hongshan,HongShan (HSG),fund,China,"Neil Shen's firm, ex-Sequoia China","Backer of MiniMax, Moonshot, Manus, Unitree",2026-12
+neil-shen,Neil Shen,person,China,"Founding managing partner, HongShan",Runs HSG; personal AI holdings not disclosed,2026-12
+zhenfund,ZhenFund,fund,China,Beijing seed investor,Seed backer of Moonshot; Manus buy-back,2026-12
+5y-capital,5Y Capital,fund,China,China VC (Liu Qin),Backer of Moonshot and StepFun,2026-05
+qiming,Qiming Venture Partners,fund,China,China VC firm,Co-led Zhipu B1; StepFun backer,2026-07
+susquehanna,Susquehanna (SIG),fund,US,US trading firm; early ByteDance investor,~15% of ByteDance (estimate),2026-12
+xi-jinping,Xi Jinping,person,China,"General Secretary of the CCP, China's President; top decider on AI and chip strategy",Sets the 'whole-nation' drive for AI and chip self-reliance,2025-04
+li-qiang,Li Qiang,person,China,Premier of the State Council; runs government AI programmes,"State Council pushes ultra-large AI computing build-out, June 2026",2026-06
+ding-xuexiang,Ding Xuexiang,person,China,"Executive Vice Premier, Politburo Standing Committee; Director of the Central Science and Technology Commission",Heads the Party's top science-and-technology commission,2026-01
+he-lifeng,He Lifeng,person,China,Vice Premier; China's lead economic and trade negotiator with the US,"Co-led first US-China AI dialogue with Bessent, Sept 2026",2026-09
+yin-hejun,Yin Hejun,person,China,Minister of Science and Technology,"Runs MOST, which carries out national tech programmes",2026-01
+zheng-shanjie,Zheng Shanjie,person,China,"Chairman, National Development and Reform Commission",Heads the economic planner behind state capital and compute policy,2026-12
+zhuang-rongwen,Zhuang Rongwen,person,China,"Director, Cyberspace Administration of China; deputy head of the Party Propaganda Department",CAC regulates AI and reportedly told firms to drop Nvidia orders,2026-11
+li-lecheng,Li Lecheng,person,China,"Former MIIT minister (2025-26); now Party Secretary of Anhui, home of CXMT","Moved from industry ministry to lead Anhui, Sept 2026",2026-11
+central-st-commission,Central Science and Technology Commission,government,China,CCP body set up to centralise control of science and technology policy,Party-level command of tech policy; led by Ding Xuexiang,2026-01
+china-mof,Ministry of Finance,government,China,Largest shareholder of the Big Funds; funds the national venture guidance fund,"60bn yuan into Big Fund III, its largest shareholder",2026-12
+miit,Ministry of Industry and Information Technology (MIIT),government,China,"Industry regulator for chips, telecom and computing","Minister post shown vacant since November 6, 2026",2026-11
+ndrc,National Development and Reform Commission (NDRC),government,China,State planner; co-launched the national venture guidance fund,Co-runs 1tn-yuan venture guidance fund,2026-12
+cac,Cyberspace Administration of China (CAC),government,China,"Internet, data and AI regulator",Reportedly ordered firms to stop buying Nvidia RTX Pro 6000D,2025-09
+china-big-fund-ii,Big Fund II,fund,China,"Second national chip fund (2019), 204.15bn yuan registered","204.15bn yuan; holds stakes in CXMT, YMTC, SMIC units",2026-12
+china-big-fund-iii,Big Fund III,fund,China,"Third national chip fund (May 2024), 344bn yuan registered capital",344bn yuan (about $51B) registered; 19 state shareholders,2026-12
+vc-guidance-fund,National Venture Capital Guidance Fund,fund,China,State fund-of-funds for early-stage hard tech (launched December 2025),"100bn yuan fiscal money, targets 1tn yuan with others",2026-12
+cdb-capital,CDB Capital (China Development Bank Financial),bank,China,China Development Bank's equity arm; anchor in all three Big Funds,Second-largest in Big Fund III (10.47%) and II (22bn yuan),2026-12
+shanghai-guosheng,Shanghai Guosheng Group,fund,China,Shanghai state capital operator,8.72% of Big Fund III; 15bn yuan in Big Fund II,2026-12
+china-state-banks,China's six big state banks,bank,China,"ICBC, ABC, CCB, BOC, Bank of Communications, Postal Savings Bank","114bn yuan into Big Fund III, their first Big Fund stake",2026-12
+china-tobacco,China National Tobacco Corporation,other,China,State tobacco monopoly; a major chip-fund backer,15bn yuan into Big Fund II,2026-12
+shanghai-government,Shanghai state capital (Guotou and city funds),government,China,City government and its investment arms,6.03bn-yuan city chip fund,2026-12
+beijing-government,Beijing municipal government,government,China,City government and its investment funds,100bn-yuan government investment funds for AI and robotics,2026-07
+shenzhen-government,Shenzhen municipal government (SASAC),government,China,City state-asset owner behind Huawei-linked chip firms,Ultimate owner of chip-toolmaker SiCarrier,2026-12
+hefei-government,Hefei and Anhui state capital,government,China,City/provincial investment vehicles that co-founded CXMT,Paper gain above 1tn yuan on CXMT (market estimate),2026-07
+china-local-power,"Gansu, Guizhou and Inner Mongolia governments",government,China,Provincial governments subsidising data-centre electricity,Up to 50% off power bills for data centres on Chinese chips,2025-11
+china-unicom,China Unicom,cloud,China,State telecom carrier,"About 50bn yuan 2026 capex, over 35% to computing",2026-03
+smic,SMIC,chip,China,China's largest contract chipmaker,$9.33B revenue 2025; $193M government funding received,2026-12
+smsc,SMIC South (SMSC),chip,China,SMIC's advanced-node Shanghai fab company,"Capital raised from $6.5B to $10.08B, mostly state funds",2026-12
+cict,China Information and Communication Technology Group (CICT/Datang),other,China,Central state-owned telecom-equipment group; SMIC's largest shareholder,Owns 14.97% of SMIC,2025-12
+liang-mong-song,Liang Mong Song,person,China,Co-CEO of SMIC (process technology lead),$1.975M pay in 2025,2025-12
+zhao-haijun,Zhao Haijun,person,China,Co-CEO of SMIC,$1.97M pay in 2025,2025-12
+hua-hong,Hua Hong Semiconductor,chip,China,Shanghai state-controlled foundry,17.29bn yuan revenue 2025,2026-12
+sicarrier,SiCarrier,supplychain,China,Shenzhen state-owned chip-equipment maker linked in reporting to Huawei,Sought $2.8B at $11B valuation (2025),2025-09
+szmii,Shenzhen Major Industry Investment Group,fund,China,Shenzhen state investment group,"State parent of SiCarrier, SwaySure and Pengxinxu",2025-09
+swaysure,SwaySure Technology,chip,China,Shenzhen memory chipmaker tied in reporting to Huawei,On US Entity List since December 2024,2024-12
+pengxinxu,Pengxinxu (PXW),chip,China,Shenzhen chipmaker tied in reporting to Huawei,On US Entity List since December 2024,2024-12
+cxmt,CXMT (ChangXin Memory),chip,China,"China's largest DRAM maker, Hefei; STAR-listed July 2026",Raised about 57.9bn yuan; 61.8bn yuan revenue 2025,2026-12
+zhu-yiming,Zhu Yiming,person,China,Chairman of CXMT; founder of GigaDevice,CXMT stake about 77.9bn yuan at debut close (press),2026-10
+gigadevice,GigaDevice,chip,China,Listed Chinese chip designer founded by Zhu Yiming,Holds 1.80% of CXMT,2026-05
+ymtc,YMTC (Changjiang Storage Holding),chip,China,"China's top NAND flash maker, Wuhan; STAR IPO pending",63.2bn yuan revenue 2025; 33bn yuan IPO on hold,2026-12
+chen-nanxiang,Chen Nanxiang,person,China,Chairman and President of YMTC's parent,Leads China's largest NAND maker,2026-08
+chen-tianshi,Chen Tianshi,person,China,"Founder, chairman and CEO of Cambricon",Hurun 2026 wealth 205bn yuan (estimate),2026-10
+cas-suanyuan,Zhongke Suanyuan (CAS asset company),fund,China,State-owned asset company of the CAS computing institute,15.57% of Cambricon,2025-12
+moore-threads,Moore Threads,chip,China,"Beijing GPU maker, STAR-listed December 2025",1.51bn yuan revenue 2025; 1.0bn yuan loss,2026-12
+zhang-jianzhong,Zhang Jianzhong,person,China,"Founder, chairman and GM of Moore Threads; ex-Nvidia",7.2M yuan 2025 pay; 9.41% held directly,2026-10
+metax,MetaX,chip,China,"Shanghai GPU maker, STAR-listed December 2025",1.64bn yuan revenue 2025,2026-12
+chen-weiliang,Chen Weiliang,person,China,Founder and controller of MetaX,Hurun 2026 wealth 37.5bn yuan (estimate),2026-10
+biren,Biren Technology,chip,China,"Shanghai GPU designer, Hong Kong-listed January 2026",1.24bn yuan revenue in H1 2026,2026-12
+zhang-wen,Zhang Wen,person,China,"Founder, chairman and CEO of Biren","Owns 7.51% of Biren, controls a further 7.84%",2026-06
+enflame,Enflame (Suiyuan),chip,China,Shanghai AI chip maker heavily tied to Tencent; STAR IPO 2026,83.8% of 2025 revenue came via Tencent,2026-09
+zhao-lidong,Zhao Lidong,person,China,"Co-founder, chairman of Enflame",With Zhang Yalin controls 28.14% of Enflame,2026-06
+hygon,Hygon,chip,China,STAR-listed x86 CPU and AI accelerator designer,14.38bn yuan revenue 2025,2026-12
+sugon,Sugon (Dawning Information),bigtech,China,State-linked supercomputer and server maker,"Hygon's largest shareholder, 27.96%",2025-12
+chengdu-government,Chengdu state investment groups,government,China,Chengdu Industry Investment and Chengdu Hi-tech Investment,Own about 17% of Hygon between them,2025-12
+naura,Naura Technology,supplychain,China,"China's largest chip-equipment maker, Beijing state-controlled",39.35bn yuan revenue; 1.21bn yuan grants booked (2025),2026-12
+beijing-electronics,Beijing Electronics Holding,fund,China,Beijing state-owned electronics group,Controls Naura,2026-04
+amec,AMEC,supplychain,China,Shanghai etch-tool maker,483M yuan government grants booked in 2025,2026-12
+gerald-yin,Gerald Yin (Yin Zhiyao),person,China,"Founder, chairman and GM of AMEC",6.84M yuan 2025 salary plus long-term incentive,2025-12
+piotech,Piotech,supplychain,China,Shenyang deposition-equipment maker,6.52bn yuan revenue 2025; Big Fund I owns 18.59%,2026-12
+smee,SMEE,supplychain,China,Shanghai lithography-tool maker (unlisted),Shanghai Electric is its largest holder,2026-03
+ding-wenwu,Ding Wenwu,person,China,Former general manager of the Big Fund,Under anti-graft probe since July 2022; no verdict found,2022-07
+lu-jun,Lu Jun,person,China,"Former president of Sino IC Capital, the Big Fund manager","Expelled from the Party for bribery, sent to prosecutors",2023-01
+zhao-weiguo,Zhao Weiguo,person,China,Former chairman of Tsinghua Unigroup (chip conglomerate),"Suspended death sentence, May 2025",2025-05
+michael-intrator,Michael Intrator,person,US,"Co-founder, CEO & President, CoreWeave",38.7% of votes; sold $907M+ of stock in 2026,2026-12
+brian-venturo,Brian Venturo,person,US,"Co-founder, Chief Strategy Officer, CoreWeave",20.3% voting power (Apr 2026),2026-12
+brannin-mcbee,Brannin McBee,person,US,"Co-founder, Chief Development Officer, CoreWeave",14.59% voting power (Apr 2026),2026-12
+magnetar,Magnetar,fund,US,Hedge fund; early CoreWeave backer and lender,~15% of CoreWeave stock (May 2026),2026-12
+nebius,Nebius Group,cloud,Europe,"Amsterdam-based AI cloud (ex-Yandex N.V.), Nasdaq-listed",$40B+ contracted with investment-grade buyers,2026-12
+arkady-volozh,Arkady Volozh,person,Europe,"Founder & CEO, Nebius Group",~52% voting power via family trust,2026-12
+crusoe,Crusoe,cloud,US,AI data-center developer and cloud (ex flare-gas mining),$3.9B Series F at $30.9B (Sept 2026),2026-12
+chase-lochmiller,Chase Lochmiller,person,US,"Co-founder & CEO, Crusoe","Leads Crusoe, valued $30.9B",2026-12
+atreides,Atreides Management,fund,US,Investment firm; Crusoe Series F co-lead,Co-led Crusoe's $3.9B round,2026-12
+lambda,Lambda,cloud,US,GPU cloud preparing an IPO,Raising up to $4B pre-IPO (not closed),2026-12
+nscale,Nscale,cloud,Europe,UK AI infrastructure company; US IPO delayed,IPO delayed Dec 2026,2026-12
+josh-payne,Josh Payne,person,Europe,"Founder & CEO, Nscale",19.1M-share IPO performance award,2026-12
+aker,Aker ASA,other,Europe,Norwegian industrial investor; Nscale's largest holder,~23% of Nscale,2026-12
+third-point,Third Point,fund,US,Hedge fund; led Nscale convertible,Led Nscale's $3.36B notes,2026-12
+fluidstack,Fluidstack,cloud,US,"AI neocloud; Anthropic build-out partner, Google-backstopped",Reported $18B valuation (2026),2026-12
+jane-street,Jane Street,fund,US,Quant trading firm now investing heavily in AI,$19B of cloud deals and $4B of CoreWeave stock,2026-12
+iren,IREN,cloud,Other,Australia-founded bitcoin miner turned AI cloud,$9.7B Microsoft contract,2026-12
+cipher,Cipher Mining,cloud,US,Bitcoin miner turned AI data-center landlord,$5.5B AWS lease,2026-12
+terawulf,TeraWulf,cloud,US,Bitcoin miner turned AI data-center landlord,$19B Anthropic lease (Nov 2026),2026-12
+applied-digital,Applied Digital,cloud,US,North Dakota AI campus developer,$41B+ contracted base-term revenue,2026-12
+macquarie,Macquarie,bank,Asia,Australian asset manager/bank; sold Aligned,Up to $5B for Applied Digital,2026-12
+firmus,Firmus Technologies,cloud,Asia,Australian AI-factory builder,$10.5B+ valuation (Aug 2026),2026-12
+together-ai,Together AI,cloud,US,AI cloud for open models,$800M at $8.3B (July 2026),2026-12
+aramco-ventures,Aramco Ventures,fund,Gulf,Saudi Aramco venture arm,Led Together AI's $800M,2026-12
+aip,AI Infrastructure Partnership (AIP),fund,US,"BlackRock/GIP, MGX-led AI infrastructure partnership","Targets $30B equity, $100B with debt",2026-12
+aligned,Aligned Data Centers,cloud,US,"Data-center developer, 6.4+ GW operating and planned",Bought for ~$40B (July 2026),2026-12
+vantage,Vantage Data Centers,cloud,US,Data-center developer building Oracle/OpenAI campuses,$38B loans for Texas and Wisconsin,2026-12
+digital-realty,Digital Realty,cloud,US,Listed data-center REIT,$3.25B hyperscale fund closed,2026-12
+equinix,Equinix,cloud,US,Listed data-center REIT,"$15B+ xScale JV with GIC, CPP",2026-12
+related-digital,Related Digital,cloud,US,Developer of Oracle's Michigan campus,$16B Michigan financing,2026-12
+hyperion-jv,Meta Hyperion JV (Beignet),other,US,"Off-balance-sheet Louisiana campus vehicle: Blue Owl 80%, Meta 20%","$27B bond, largest of its kind",2026-12
+el-paso-jv,Meta El Paso JV (Sopaipilla),other,US,"~1 GW Texas campus: BlackRock 80%, Meta 20%",$12-13B debt financing (2026),2026-12
+stephen-schwarzman,Stephen Schwarzman,person,US,"Chairman, CEO & co-founder, Blackstone",$1.24B received in 2025,2026-12
+jon-gray,Jon Gray,person,US,"President & COO, Blackstone",$302.6M received in 2025,2026-12
+apollo,Apollo Global Management,fund,US,Alternative asset manager; lead AI chip lender,Led $35B Anthropic loan; $40B SpaceX lease,2026-12
+marc-rowan,Marc Rowan,person,US,"CEO, Apollo","Runs Apollo, lead AI chip lender",2026-12
+bruce-flatt,Bruce Flatt,person,Other,"CEO, Brookfield Corporation",Runs Brookfield's $100B AI push,2026-12
+kkr,KKR,fund,US,Asset manager; launched Helix AI infrastructure company,Helix: $10B+ committed,2026-12
+helix,Helix Digital Infrastructure,other,US,"KKR-launched AI infrastructure company, led by Adam Selipsky",$10B+ committed,2026-12
+ares,Ares Management,fund,US,Private credit and real assets manager,Arranged $2.4B for Vantage,2026-12
+jpmorgan,JPMorgan Chase,bank,US,Largest US bank; lead AI data-center lender,"Leads Abilene, Vantage, SoftBank loans",2026-12
+jamie-dimon,Jamie Dimon,person,US,"Chairman & CEO, JPMorgan Chase","$43M board-approved pay, 2025",2026-12
+larry-fink,Larry Fink,person,US,"Chairman & CEO, BlackRock; chairs AIP","$37.7M pay, 2025",2026-12
+morgan-stanley,Morgan Stanley,bank,US,Arranger of off-balance-sheet AI debt,Arranged $27B Hyperion bond,2026-12
+goldman-sachs,Goldman Sachs,bank,US,Investment bank; arranger and placement agent,"In SoftBank, SpaceX, Nscale deals",2026-12
+mufg,MUFG,bank,Japan,Japan's largest bank; major AI project lender,Co-led Vantage and CoreWeave loans,2026-12
+smbc,SMBC,bank,Japan,Sumitomo Mitsui Banking,Co-underwrote SoftBank $40B bridge,2026-12
+mizuho,Mizuho,bank,Japan,Japanese megabank; lead lender to SoftBank,Arranger of $40B and $11.9B SoftBank loans,2026-09
+bank-of-america,Bank of America,bank,US,Arranged Michigan campus bonds,Sold $14B Michigan bonds,2026-12
+citigroup,Citigroup,bank,US,US bank,$3.5B Nebius facility,2026-12
+ai-debt-market,AI debt market (2025-26),other,Other,Aggregate AI-linked borrowing,$599B AI-related debt in 2026,2026-12
+vistra,Vistra,other,US,Power producer,Meta and AWS nuclear PPAs,2026-12
+ge-vernova,GE Vernova,other,US,Gas turbine and grid equipment maker,$197B backlog (Q3 2026),2026-12
+oklo,Oklo,other,US,Advanced nuclear developer,"Meta prepayment, 1.2 GW Ohio",2026-12
+masayoshi-son,Masayoshi Son,person,Japan,"Founder, Chairman & CEO of SoftBank Group",Owns 32.67% of SoftBank Group,2026-09
+ampere,Ampere Computing,chip,US,"Arm-based server chip designer, SoftBank subsidiary",Bought by SoftBank for $6.5B,2025-11
+abb-robotics,ABB Robotics,other,Europe,"ABB's robotics business, being sold to SoftBank",$5.4B sale to SoftBank pending,2026-11
+digitalbridge,DigitalBridge,fund,US,"Digital-infrastructure asset manager (data centres, towers, fibre), SoftBank-controlled","Bought by SoftBank, ~$3.1B",2026-09
+tahnoon-bin-zayed,Sheikh Tahnoon bin Zayed Al Nahyan,person,Gulf,"Deputy Ruler of Abu Dhabi, UAE National Security Advisor, Chairman of MGX and G42",Chairs MGX and G42,2026-12
+khaldoon-al-mubarak,Khaldoon Al Mubarak,person,Gulf,Managing Director & Group CEO of Mubadala; Vice Chairman of MGX,Runs $385B Mubadala,2026-04
+ahmed-yahia,Ahmed Yahia Al Idrissi,person,Gulf,Managing Director & CEO of MGX,Runs the $49B MGX fund,2026-10
+g42,G42,other,Gulf,Abu Dhabi AI group chaired by Sheikh Tahnoon,$1.5B from Microsoft (2024),2026-12
+mubadala,Mubadala,sovereign,Gulf,Abu Dhabi sovereign investor,AUM $385B (2025),2026-04
+limad,L'imad Holding (absorbed ADQ),sovereign,Gulf,Abu Dhabi sovereign holding that took over ADQ in 2026; chaired by Crown Prince Sheikh Khaled,Absorbed ADQ ($263B assets),2026-01
+world-liberty-financial,World Liberty Financial,other,US,Trump-family-linked crypto venture (USD1 stablecoin),MGX settled $2B Binance deal in its USD1,2026-12
+pif,Public Investment Fund (PIF),sovereign,Gulf,Saudi sovereign wealth fund chaired by Crown Prince Mohammed bin Salman,AUM above $900B,2026-08
+mohammed-bin-salman,Mohammed bin Salman,person,Gulf,Crown Prince and Prime Minister of Saudi Arabia; Chairman of PIF,Chairs PIF; launched HUMAIN,2026-04
+yasir-al-rumayyan,Yasir Al-Rumayyan,person,Gulf,Governor of PIF,Runs $900B+ PIF,2026-04
+humain,HUMAIN,other,Gulf,"PIF-Aramco AI company (data centres, cloud, models)",$3B into xAI; PIF 51% / Aramco 49%,2026-11
+tareq-amin,Tareq Amin,person,Gulf,CEO of HUMAIN,Deployed $3B into xAI,2026-02
+aramco,Saudi Aramco,other,Gulf,Saudi state-controlled oil company,$2.6B for 49% of HUMAIN,2026-11
+qia,Qatar Investment Authority,sovereign,Gulf,Qatar's sovereign wealth fund,$20B AI venture via Qai with Brookfield,2026-11
+mohammed-al-sowaidi,Mohammed Saif Al-Sowaidi,person,Gulf,CEO of QIA (since Nov 2024),Runs QIA,2026-11
+kia,Kuwait Investment Authority,sovereign,Gulf,Kuwait's sovereign wealth fund,Anchor investor in AI Infra Partnership,2025-06
+saoud-al-sabah,Sheikh Saoud Salem Al-Sabah,person,Gulf,Managing Director of Kuwait Investment Authority,Signed KIA into AIP,2026-10
+gic,GIC,sovereign,Asia,Singapore sovereign wealth fund,$4.5B+ into Anthropic,2026-11
+lim-chow-kiat,Lim Chow Kiat,person,Asia,CEO of GIC (since 2017),Runs GIC,2026-04
+dilhan-pillay,Dilhan Pillay Sandrasegara,person,Asia,CEO of Temasek Holdings,Targets 10-15% AI allocation,2026-04
+nicolai-tangen,Nicolai Tangen,person,Europe,CEO of Norges Bank Investment Management,Warns of AI-bubble risk,2026-08
+cppib,CPP Investments,sovereign,Other,Canada Pension Plan investment manager,$50M Anthropic + $50M Cohere (2025),2026-07
+otpp,Ontario Teachers' Pension Plan,sovereign,Other,Canadian teachers' pension investor,Anthropic Series F investor,2026-03
+korea-nps,Korea National Pension Service,sovereign,Korea,South Korea's national pension fund,"7.84% of Samsung, 7.32% of SK hynix",2026-10
+bayo-ogunlesi,Adebayo Ogunlesi,person,US,Chairman & CEO of Global Infrastructure Partners; BlackRock and OpenAI director,On the OpenAI board,2026-07
+capital-group,Capital Group,fund,US,Large active asset manager,Co-led Anthropic Series H,2026-05
+philippe-laffont,Philippe Laffont,person,US,Founder of Coatue Management,Runs ~$70B Coatue,2026-03
+brad-gerstner,Brad Gerstner,person,US,Founder & CEO of Altimeter Capital,Planned $5B Anthropic IPO order,2026-12
+d1-capital,D1 Capital Partners,fund,US,Crossover fund run by Dan Sundheim,Co-led Anthropic Series H,2026-05
+tiger-global,Tiger Global,fund,US,Hedge and venture fund founded by Chase Coleman,Possible ~$5B paper gain on OpenAI,2026-10
+situational-awareness,Situational Awareness LP,fund,US,AI-themed hedge fund founded by ex-OpenAI researcher Leopold Aschenbrenner,Peaked ~$45B; lost most in Jul 2026,2026-11
+leopold-aschenbrenner,Leopold Aschenbrenner,person,US,Founder of Situational Awareness LP,Fund’s Anthropic stake put at ~$5B,2026-11
+gavin-baker,Gavin Baker,person,US,Founder & CIO of Atreides Management,Big SpaceX/xAI bet,2026-06
+marc-andreessen,Marc Andreessen,person,US,"Co-founder & General Partner, a16z",Forbes est. $18.5B net worth,2026-11
+ben-horowitz,Ben Horowitz,person,US,"Co-founder & General Partner, a16z",Among top 2026 political donors,2026-10
+calpers,CalPERS,sovereign,US,California public employees' pension; LP in venture funds,$400M commitment to a16z fund,2023-12
+utimco,UTIMCO,fund,US,University of Texas/Texas A&M endowment manager; VC limited partner,Disclosed new Founders Fund commitment,2026-08
+sanabil,Sanabil Investments,fund,Gulf,PIF-owned investor; LP in US venture funds,~$3B a year commitments,2026-12
+alfred-lin,Alfred Lin,person,US,Co-steward of Sequoia Capital,Co-runs Sequoia since Nov 2025,2025-11
+pat-grady,Pat Grady,person,US,Co-steward of Sequoia Capital,Co-runs Sequoia since Nov 2025,2025-11
+josh-kushner,Joshua Kushner,person,US,Founder and managing partner of Thrive Capital,Forbes est. $16.7B net worth,2026-08
+founders-fund,Founders Fund,fund,US,Venture firm co-founded by Peter Thiel,$6B growth fund; early backer of SpaceX,2026-05
+vinod-khosla,Vinod Khosla,person,US,Founder of Khosla Ventures,Forbes estimate ~$10.4B (Dec 2026),2026-10
+lightspeed,Lightspeed Venture Partners,fund,US,Venture firm,$9B raised Dec 2025,2026-08
+greenoaks,Greenoaks,fund,US,Growth firm run by Neil Mehta,Co-led Anthropic Series H,2026-05
+neil-mehta,Neil Mehta,person,US,Founder & Managing Partner of Greenoaks,Led into Anthropic Series H,2026-05
+general-catalyst,General Catalyst,fund,US,Venture and growth firm,Targeting ~$10B new fund,2026-08
+iconiq,ICONIQ,fund,US,Wealth manager for tech billionaires and growth investor,$6B+ into Anthropic,2026-12
+menlo-ventures,Menlo Ventures,fund,US,Venture firm; runs Anthology Fund with Anthropic,Anthropic stake ~$14B (reported),2026-06
+spark-capital,Spark Capital,fund,US,Venture firm with an Anthropic board seat (Yasmin Razavi),$75M Anthropic bet now ~$7B,2026-10
+kleiner-perkins,Kleiner Perkins,fund,US,Venture firm,$3.5B raised Mar 2026,2026-03
+accel,Accel,fund,US,Venture firm; Anthropic and Cursor backer,$5B raised Apr 2026,2026-04
+benchmark,Benchmark,fund,US,Early-stage venture firm,~$3.3B Cerebras stake at IPO price,2026-05
+bessemer,Bessemer Venture Partners,fund,US,Venture firm,$5.75B raised Sep 2026,2026-09
+y-combinator,Y Combinator,fund,US,Startup accelerator led by Garry Tan,Est. ~0.6% of OpenAI,2026-05
+elad-gil,Elad Gil,person,US,Solo venture investor (Gil Capital funds),Fund target nearly $3B,2026-12
+donald-trump,Donald Trump,person,US,President of the United States,"Sets AI, chip-export and equity-stake policy",2026-12
+david-sacks,David Sacks,person,US,PCAST co-chair; White House AI and crypto czar until March 2026,Divested $200M+ crypto holdings with Craft (per waivers),2026-12
+michael-kratsios,Michael Kratsios,person,US,"Director, White House OSTP; PCAST co-chair",Co-chairs PCAST with David Sacks,2026-12
+howard-lutnick,Howard Lutnick,person,US,US Secretary of Commerce,Oversees CHIPS equity stakes and chip export licences,2026-12
+scott-bessent,Scott Bessent,person,US,US Treasury Secretary,Took a leading AI policy role; will not be 'AI czar',2026-12
+jeffrey-kessler,Jeffrey Kessler,person,US,Under Secretary of Commerce for Industry and Security (BIS),Runs US chip export licensing and enforcement,2026-12
+pete-hegseth,Pete Hegseth,person,US,US Secretary of Defense (War),"Heads the Pentagon, a large AI buyer",2026-12
+emil-michael,Emil Michael,person,US,Under Secretary of War for Research and Engineering; Pentagon CTO,Sold xAI stake for $5M-$25M while in office,2026-12
+trump-admin,Trump administration (White House),government,US,Executive branch setting AI policy,Takes equity stakes and revenue cuts in chip firms,2026-12
+us-commerce,US Department of Commerce,government,US,"CHIPS funder, equity holder and chip-export licensor",$8.9B Intel investment for shares and warrant,2026-12
+us-doe,US Department of Energy,government,US,Runs the Genesis Mission AI-for-science programme,Genesis Mission: $5B+ federal commitments announced,2026-12
+us-congress,US Congress,government,US,Legislature; Democrats won control in the Nov 2026 midterms,House passed chip-export package 331-0 (Dec 21),2026-12
+xlight,xLight,supplychain,US,EUV free-electron laser start-up,$150M CHIPS award for $150M equity,2026-12
+vulcan-elements,Vulcan Elements,supplychain,US,Rare-earth magnet maker,$620M conditional Pentagon loan,2026-12
+usa-rare-earth,USA Rare Earth,supplychain,US,Rare-earth miner and magnet maker,Up to $277M grant + $1.3B loan (CHIPS),2026-12
+anderon,Anderon (IBM),supplychain,US,IBM quantum chip foundry venture,$1B CHIPS funding,2026-12
+sandboxaq,SandboxAQ,other,US,AI and quantum software firm,$500M CHIPS agreement with government equity,2026-12
+globalfoundries,GlobalFoundries,chip,US,Contract chipmaker,$1.5B CHIPS award (2024),2026-12
+texas-instruments,Texas Instruments,chip,US,Analog chipmaker,$1.6B CHIPS award,2026-12
+amkor,Amkor Technology,supplychain,US,Chip packaging firm,$407M CHIPS award,2026-12
+megaspeed,Megaspeed,cloud,Asia,Singapore-based Nvidia customer under US suspicion,"Added to US entity list Nov 23, 2026",2026-12
+meta-atep,American Technology Excellence Project (Meta PAC),other,US,Meta-funded super PAC for state races,$45M from Meta,2026-12
+america-pac,America PAC,other,US,Musk's own super PAC,About $216M from Musk,2026-12
+senate-leadership-fund,Senate Leadership Fund,other,US,Senate Republican super PAC,About $168M from Musk,2026-12
+congressional-leadership-fund,Congressional Leadership Fund,other,US,House Republican super PAC,About $30M from Musk,2026-12
+white-house-ballroom,White House ballroom fund,other,US,Privately financed ballroom project,$330M+ on donor list (Oct 2026),2026-12
+trump-inaugural,Trump 2025 inaugural committee,other,US,Inauguration fundraising committee,Record $239M raised,2026-12
+federal-lobbying,US federal lobbying (LDA spend),other,US,Bucket for disclosed lobbying outlays; money is not paid to Congress,Top tech/AI firms spent $100M+ in 2025,2026-12
+trump-family-entities,Trump family business entities,other,US,Family entities holding the World Liberty interest,Reported $187M from the UAE-linked stake purchase,2026-12
+binance,Binance,other,Other,Crypto exchange,Took $2B from MGX in USD1,2026-12
+uae-government,United Arab Emirates government,government,Gulf,State backer of MGX and the US-UAE AI campus,Moved to US export Group A:5 (July 2026),2026-12
+saudi-government,Saudi government,government,Gulf,Signed AI cooperation with the US; backs Humain,Humain still needs chip licences,2026-12
+uk-government,UK government,government,Europe,"Funds AI compute, safety institute and sovereign AI",Up to £500M Sovereign AI fund,2026-12
+uk-aisi,UK AI Security Institute,government,Europe,Government frontier-model testing body,Extra £120M in Oct 2026 Budget,2026-12
+uk-sovereign-ai,UK Sovereign AI Unit,sovereign,Europe,State fund backing UK AI firms,Backed by up to £500M,2026-12
+isambard-ai,Isambard-AI,cloud,Europe,UK national AI supercomputer in Bristol,£225M government investment,2026-12
+eu-commission,European Commission,government,Europe,EU executive; AI Act and gigafactory programme,AI Act high-risk rules delayed to Dec 2027,2026-12
+eu-gigafactories,EU AI Gigafactories programme,other,Europe,Public-private compute sites; awards expected early 2027,€30B+ total investment sought,2026-12
+france-government,French government,government,Europe,Promoter of AI campus investment,€109B AI pledges announced (Feb 2025),2026-12
+bpifrance,Bpifrance,bank,Europe,French state investment bank,Co-leads 3 GW Campus AI plan,2026-12
+campus-ai-france,Campus AI (France),cloud,Europe,AI campus joint venture,Target up to 3 GW,2026-12
+germany-government,German government,government,Europe,Set to be an anchor customer of Cohere-Aleph Alpha,Planned anchor customer; no contract value known,2026-12
+netherlands-government,Netherlands government,government,Europe,Licenses ASML exports,Opposes US MATCH Act,2026-12
+japan-government,Japanese government (METI),government,Japan,Chip and AI subsidiser,About ¥2.9 trillion committed to Rapidus,2026-12
+korea-government,Korean government,government,Korea,"Funds chips, AI and GPU purchases","Gets 50,000 of 260,000 Nvidia GPUs",2026-12
+korea-growth-fund,Korea National Growth Fund,sovereign,Korea,Public-private strategic industry fund,₩150 trillion over five years,2026-12
+furiosaai,FuriosaAI,chip,Korea,AI inference chip designer,~₩800B growth-fund package,2026-12
+upstage,Upstage,lab,Korea,Korean AI model company,₩560B growth-fund investment approved,2026-12
+india-government,Government of India,government,Asia,Runs the IndiaAI Mission,"₹10,372 crore IndiaAI Mission",2026-12
+reliance,Reliance Industries,other,Asia,Indian conglomerate building AI infrastructure,$110B seven-year AI pledge,2026-12
+adani,Adani Group,other,Asia,Indian conglomerate building data centres,$100B data-centre pledge to 2035,2026-12
+tata,Tata Group (TCS),other,Asia,"Indian IT group, data-centre partner of OpenAI","100 MW for OpenAI, option to 1 GW",2026-12
+canada-government,Government of Canada,government,Other,Sovereign AI compute funder and Cohere investor,Up to C$1.6B equity in Cohere,2026-12
+israel-government,Government of Israel,government,Other,National AI Directorate buys compute,~NIS 2.59B Nebius GPU deal,2026-12
+indiaai-mission,IndiaAI Mission,government,Asia,India's national AI compute and startup programme,"38,000+ GPUs onboarded",2026-12
+wendell-huang,Wendell Huang,person,Taiwan,"Senior Vice President and CFO, TSMC",NT$339.5M paid for 2025,2026-04
+tsmc-officers,TSMC officers,other,Taiwan,The other 27 listed officers of TSMC,NT$6.3B shared for 2025,2026-04
+project-jupiter,Project Jupiter,other,US,"New Mexico AI campus leased to Oracle, for OpenAI","$18B of bank loans, quoted at 89 to 91 cents",2026-12
+waymo,Waymo,lab,US,"Self-driving car company, majority-owned by Alphabet",$16B raised at $126B (Feb 2026),2026-02
+kling-ai,Kling AI (可灵),lab,China,Kuaishou’s AI video company,About $2.98B raised in 2026,2026-11
+decart,Decart,lab,Other,Software that makes AI chips work faster; founded in Israel,Amazon paying ~$7.5B for its technology and team,2026-11
+modexus,Modexus Solutions,supplychain,US,Cooling systems for AI data centres,Samsung buying it for $14.5B,2026-12
+surge-ai,Surge AI,lab,US,Sells the human-made data AI labs train on,"~$1.4B revenue in 2025, no outside investors",2026-11
+edwin-chen,Edwin Chen,person,US,"Founder and CEO, Surge AI","About 75% of Surge AI, ~$18B on paper",2026-11
+anduril,Anduril,lab,US,"AI-run drones, sensors and weapons for the military",$5B raised at $61B (May 2026),2026-05
+innolight,Zhongji Innolight (中际旭创),supplychain,China,Largest maker of the optical links between AI chips,"~$5.6B of sales in 2025, 91% from abroad",2026-08
+lenovo,Lenovo (联想),bigtech,China,"World’s largest PC maker, now selling AI servers",$30.2B of sales in one quarter,2026-11
+inspur,Inspur (浪潮信息),supplychain,China,State-controlled maker of AI servers,RMB164.8bn of sales in 2025; one buyer took 39%,2026-08
+energy-capital-partners,Energy Capital Partners,fund,US,US power investor,$25B power plan with Abu Dhabi’s ADQ,2025-03
+lin-tsung-chi,Lin Tsung-chi (林聰吉),person,Taiwan,"Founder and chair, King Slide",$19.5B on paper (Aug 2026),2026-08
+anthropic-employees,Anthropic staff,other,US,Holders of staff shares,About $4.66B sold in April 2026,2026-10
+recursive,Recursive Superintelligence,lab,US,Startup trying to build AI that improves itself,$650M raised at $4.65B (May 2026),2026-05
+ricursive,Ricursive Intelligence,lab,US,Building AI that designs AI chips,$335M raised at $4B (January 2026),2026-02
+anthropic-public-benefit-fund,Anthropic Public Benefit Fund,other,US,"Anthropic’s own giving fund, holding non-voting shares","846.8M shares, about $70B at the IPO price",2026-11
+ftc,Federal Trade Commission,government,US,US consumer protection and competition regulator,Investigating OpenAI and Anthropic (October 2026),2026-10
+reid-hoffman,Reid Hoffman,person,US,"Greylock partner, early OpenAI donor, on Microsoft’s board until December 2026",$11.5M to a Democratic super PAC in 2026,2026-10
+lone-star-rising,Lone Star Rising,other,US,Super PAC backing Democrat James Talarico in Texas,$11.5M from Reid Hoffman,2026-12
+mbzuai,Mohamed bin Zayed University of AI,other,Gulf,Public AI university in Abu Dhabi,62% of Cerebras’s 2025 sales,2025-12
+dell,Dell Technologies,supplychain,US,Builds AI servers around Nvidia’s chips,$132.3B of AI servers still to deliver,2026-11
+michael-dell,Michael Dell,person,US,"Founder, chairman and CEO of Dell Technologies",About 40% of Dell Technologies,2026-12
+supermicro,Supermicro,supplychain,US,Builds AI servers around Nvidia’s chips,$19.9B of sales in one quarter,2026-11
+charles-liang,Charles Liang,person,US,"Co-founder, chairman and CEO of Supermicro",Has run Supermicro since 1993,2026-12
+ftx,FTX,other,Other,Bankrupt crypto exchange that owned part of Anthropic,"$500M in, about $1.3B out",2024-06
+jaan-tallinn,Jaan Tallinn,person,Europe,"Skype co-founder, early backer of DeepMind and Anthropic","Led Anthropic’s first round, $124M",2021-05
+dustin-moskovitz,Dustin Moskovitz,person,US,Facebook co-founder who funds AI safety work,"Gave to OpenAI in 2017, bought into Anthropic in 2021",2025-11
+eric-schmidt,Eric Schmidt,person,US,Former Google CEO and early Anthropic investor,In Anthropic’s first round (2021),2026-06
+1789-capital,1789 Capital,fund,US,Venture firm where Donald Trump Jr. is a partner,Over $1B in assets (September 2025),2026-05
+stargate-uae,Stargate UAE,cloud,Gulf,1GW computing campus in Abu Dhabi for OpenAI and partners,First 200MW finished (December 2026),2026-12
+california,State of California,government,US,Regulates the biggest AI developers,SB 53 signed in September 2025,2025-09
+naver,NAVER,bigtech,Korea,South Korean internet company,"Over 60,000 Nvidia chips planned",2025-10
+hyundai,Hyundai Motor Group,other,Korea,Carmaker building an AI computing centre,"50,000 Nvidia chips planned",2025-10
+ibiden,Ibiden,supplychain,Japan,Makes the base boards that AI chips are mounted on,¥2tn for four new plants,2026-12
+advantest,Advantest,supplychain,Japan,Makes the machines that test AI chips,¥845.2B of sales in six months,2026-10
+mukesh-ambani,Mukesh Ambani,person,Asia,Chairman and managing director of Reliance,The group has pledged $110B for AI,2026-06
+gautam-adani,Gautam Adani,person,Asia,Founder and chairman of the Adani Group,The group has pledged $100B for data centres,2026-06
+shanghai-electric,Shanghai Electric,supplychain,China,"Engineering group, largest holder of chip-tool maker SMEE",34.9% of SMEE,2026-11
+china-public-grants,Chinese state grants (payer not named),government,China,Public money whose receivers do not say which level of government paid,2.2bn yuan to four chip companies in 2025 (our sum),2025-12
