@@ -20,7 +20,7 @@ def edge(a,b,q):
 def cheque(when,usd,amt=None,ids=None):
     h=H[when];k=(math.log10(usd)-math.log10(7500))/(math.log10(9.009e11)-math.log10(7500))
     return f'<li style="--k:{max(0,k):.2f}"><i class="pin"></i><p class="d">{esc(h["when"])}</p><p class="a">{esc((amt or h["amt"]).split(" ",1)[0])}{"<small>"+esc((amt or h["amt"]).split(" ",1)[1])+"</small>" if " " in (amt or h["amt"]) else ""}</p><h4>{esc(h["title"])}</h4><p>{esc(h["t"])}</p>{src(h["s"])}{cards(ids if ids is not None else h["ids"][:4]) if (ids or h["ids"]) else ""}</li>'
-ERAS=[('First it was grants and governments',[('1956',7500),('1963',2.2e6),('1987',5e7,'48.3% of a chip factory'),('1993',4e4)]),
+ERAS=[('First it was grants and governments',[('1955',7500),('1963',2.2e6),('1987',5e7,'48.3% of a chip factory'),('1993',4e4)]),
  ('Then the tech companies bought in',[('Dec 2012',4.4e7),('Jan 2014',6.5e8),('Dec 2015',1e9),('Mar–July 2019',1e9),('Apr 2022',5e8)]),
  ('Then everybody paid',[('Jan 2023',1.3e10),('Jan 2025',5e11,'$500B planned'),('Aug 2025',8.9e9),('Nov 2026',9.35e10),('Dec 2026',9.009e11,'$900.9B promised')])]
 STORY=''.join(f'<li class="era"><h3>{esc(t)}</h3></li>'+''.join(cheque(*x) for x in L) for t,L in ERAS)
@@ -47,7 +47,7 @@ RSI=''.join(f'<li><b>{t}</b> {p}</li>' for _,t,p in DR)
 def slip(t,big,text,srcs,ids): return f'<li><i class="pin"></i><h3>{esc(t)}</h3><p class="a">{esc(big)}</p><p>{esc(text)}</p>{src(dict.fromkeys(srcs))}{cards(ids)}</li>'
 YOU=''.join([
  slip('Your pension','$578B or more','US public pension funds had at least this much in AI-related companies in June 2026. Ontario’s teachers own part of Anthropic.',[fact('us-public-pensions','Held between $578.1B'),edge('you','otpp','Ontario teachers')],['us-public-pensions','otpp','vanguard']),
- slip('The ads you see','98 cents in a dollar','That is how much of Meta’s sales came from ads from July to September 2026: $63.1B in all. In the same three months it put $34.9B into buildings and equipment.',[edge('you','meta','98%')],['meta','alphabet']),
+ slip('The ads you see','98 cents in a dollar','That is how much of Meta’s sales came from ads from July to September 2026: $63.1B in all. In the same three months it put $34.9B into buildings and equipment. Free ChatGPT shows ads now too, in six countries.',[edge('you','meta','98%'),fact('openai','Shows ads')],['meta','openai','alphabet']),
  slip('Your taxes','$3.2B','Texas alone gives up this much sales tax on data centres over two years. Washington turned $8.9B of chip grants into Intel shares.',[fact('us-states','Texas will give up'),edge('you','us-government','Federal taxes')],['us-states','us-government','intel']),
  slip('Your power bill','$29.4B','What data centres add to the capacity charges on the biggest US grid over four yearly auctions, by its monitor’s count. All its customers pay those.',[fact('pjm','Its independent monitor')],['pjm','constellation','vistra']),
  slip('Your subscription','1 in 12','That is how many ChatGPT users pay. OpenAI still made an operating loss of about $13.5B from July to September 2026.',[fact('you','About 1 in 12'),fact('openai','operating loss $13.5B')],['openai'])])
@@ -102,7 +102,7 @@ footer{{background:#141212;color:var(--dim);padding:26px 0 40px;font-size:16px}}
 <body>
 <header><div class="in"><b>Who pays for AI?</b><nav><a href="#you">Where you come in</a><a href="#story">The story</a><a href="#votes">Who decides</a><a href="rsi/">Self-improving AI</a><a href="map/">The map</a><a href="{REPO}">GitHub</a></nav></div></header>
 <main>
-<div class="in hero"><div><h1>Who pays for AI?</h1><p>ChatGPT is free for most people. Somebody still pays for every answer. This is who, how much, and who decides: from a $7,500 grant in 1956 to about $900 billion promised by one company, Anthropic, in 2026.</p><div class="go"><a class="b p" href="map/">Open the map</a><a class="b" href="#story">Read the story</a></div></div>
+<div class="in hero"><div><h1>Who pays for AI?</h1><p>ChatGPT is free for most people. Somebody still pays for every answer. This is who, how much, and who decides: from a $7,500 grant in 1955 to about $900 billion promised by one company, Anthropic, in 2026.</p><div class="go"><a class="b p" href="map/">Open the map</a><a class="b" href="#story">Read the story</a></div></div>
 <a class="photo" href="map/"><i class="pin"></i><img src="img/board.jpg" width="1600" height="895" alt="A dark pinboard of several hundred paper cards joined by red string, sorted into governments, funders, AI labs, big tech, banks, chip makers, Taiwan and China."><span>The map has {len(d["nodes"])} people, companies, funds and governments, joined by {len(d["edges"]):,} strings. Tap any of them to see the figures and where they come from.</span></a></div>
 {film}
 <section class="band you" id="you"><div class="in"><h2>The short answer: partly, you do</h2><p>Most people who use ChatGPT pay nothing, and the company behind it loses money. Big tech, banks, funds and governments fill the gap. But some of their money came from ordinary people first.</p><ul><li class="me"><i class="pin"></i><b>You</b><p>Not every string here will be yours, and nobody publishes the total.</p></li>{YOU}</ul></div></section>

@@ -17,7 +17,7 @@ Figures are as of 23 December 2026. This is not investment advice.
 - The US labs, the big tech companies, the chip makers, the banks and funds that lend to them, Taiwan, China, Korea, Japan, Europe and the Gulf.
 - Who owns the votes, who sits on which board, and what top people and staff are paid, where that is public.
 - Headcounts for 280 organisations, with the date and the source. They are for the whole company, because almost nobody publishes how many people work on AI.
-- Layers you can switch on and off, 12 money trails to follow step by step, a table of every payment, and a history from 1956 to 2026.
+- Layers you can switch on and off, 12 money trails to follow step by step, a table of every payment, and a history from 1955 to 2026.
 - A solid string is money paid, shares held or a rule in force. A dashed string is a promise, a plan, a maximum, a deal that was called off, or a claim someone disputes.
 
 ## How it was made, and how far to trust it
