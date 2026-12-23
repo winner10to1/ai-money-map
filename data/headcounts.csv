@@ -1,0 +1,407 @@
+﻿card_id,card,people,hedge,what_is_counted,date,status,note,part_of,source
+openai,OpenAI,4500,,employees,March 2026,reported,"The Financial Times said OpenAI aimed for about 8,000 by the end of 2026. Firms that count online profiles find 10,000 or more.",,https://fortune.com/2026/03/21/openai-double-headcount-this-year-sam-altman-anthropic-google/
+openai-foundation,OpenAI Foundation,,,,,,"OpenAI’s charity publishes no staff number. The 4,500 people work for the company.",,
+openai-employees,OpenAI current and former employees,,,,,,"See OpenAI: 4,500 people in March 2026.",,
+microsoft,Microsoft,223000,,full-time employees,June 2026,confirmed,The whole company.,,https://microsoft.com/investor/reports/ar26/index.html
+softbank,SoftBank Group,73677,,"employees, the companies it controls included",2026,reported,,,https://en.wikipedia.org/wiki/SoftBank_Group
+amazon,Amazon,1576000,,"employees, warehouse staff included",2025,reported,,,https://en.wikipedia.org/wiki/Amazon_(company)
+nvidia,Nvidia,42000,,employees,January 2026,reported,,,https://en.wikipedia.org/wiki/Nvidia
+amd,AMD,31000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/AMD
+broadcom,Broadcom,31000,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Broadcom
+cerebras,Cerebras,708,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Cerebras_Systems
+oracle,Oracle,141000,,employees,June 2026,reported,,,https://en.wikipedia.org/wiki/Oracle_Corporation
+coreweave,CoreWeave,2189,,employees,2025,reported,,,https://en.wikipedia.org/wiki/CoreWeave
+alphabet,Alphabet (Google),204757,,employees,September 2026,reported,,,https://en.wikipedia.org/wiki/Alphabet_Inc.
+sb-energy,SB Energy,,,,,,No staff number found that we could trust.,,
+thrive,Thrive Capital,64,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Thrive_Capital
+dragoneer,Dragoneer,83,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Dragoneer_Investment_Group
+mgx,MGX,,,,,,No staff number found that we could trust.,,
+a16z,Andreessen Horowitz (a16z),500,more than,employees,2024,reported,,,https://en.wikipedia.org/wiki/Andreessen_Horowitz
+de-shaw,D. E. Shaw Ventures,2500,,employees,2022,reported,,,https://en.wikipedia.org/wiki/D._E._Shaw_&_Co.
+tpg,TPG,1900,,employees,2024,reported,,,https://en.wikipedia.org/wiki/TPG_Inc.
+t-rowe,T. Rowe Price,8158,,employees,2024,reported,,,https://en.wikipedia.org/wiki/T._Rowe_Price
+coatue,Coatue Management,157,,employees,,reported,,,https://en.wikipedia.org/wiki/Coatue_Management
+openai-deployco,OpenAI Deployment Company,150,more than,"engineers joining from Tomoro, the first staff it announced",May 2026,confirmed,,openai,https://openai.com/index/openai-launches-the-deployment-company/
+helion,Helion Energy,800,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Helion_Energy
+maga-inc,MAGA Inc.,,,,,,A campaign fund. No staff number published.,,
+us-government,US federal government,2020602,,"civilian employees, without the post office",October 2026,confirmed,,,https://data.opm.gov/explore-data/analytics/workforce-size-and-composition
+us-dod,US Department of War (Defense),2000000,about,people: civilians and active-duty troops,,reported,Rounded. Wikipedia gives no date. The civilians are also in the count for the whole US government.,,https://en.wikipedia.org/wiki/United_States_Department_of_Defense
+stargate,Stargate,25000,more than,jobs expected on the sites Oracle is developing,September 2025,confirmed,"A forecast by OpenAI, not a count.",,https://openai.com/index/five-new-stargate-sites/
+sequoia,Sequoia Capital,150,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Sequoia_Capital
+blackrock,BlackRock (incl. GIP),24900,,employees,2025,reported,,,https://en.wikipedia.org/wiki/BlackRock
+blackstone,Blackstone,5285,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Blackstone_Inc.
+fidelity,Fidelity (FMR),80000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Fidelity_Investments
+temasek,Temasek,970,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Temasek_Holdings
+brookfield,Brookfield,250000,,"employees, the businesses it owns included",2025,reported,,,https://en.wikipedia.org/wiki/Brookfield_Corporation
+khosla,Khosla Ventures,45,,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://www.khoslaventures.com/team/
+stripe,Stripe,8500,,employees,2025,reported,,,"https://en.wikipedia.org/wiki/Stripe,_LLC"
+retro-biosciences,Retro Biosciences,,,,,,No staff number found that we could trust.,,
+statsig,Statsig,,,,,,Its staff are in OpenAI’s number.,,
+leading-the-future,Leading the Future (super PAC),,,,,,A campaign fund. No staff number published.,,
+anthropic,Anthropic,5300,about,employees,September 2026,reported,"From its share-sale papers, as quoted by Wikipedia.",,https://en.wikipedia.org/wiki/Anthropic
+anthropic-ltbt,Anthropic Long-Term Benefit Trust,4,,trustees,October 2026,confirmed,,,https://www.anthropic.com/news/the-long-term-benefit-trust
+public-first-action,Public First Action,,,,,,A campaign fund. No staff number published.,,
+spacex,SpaceX (with xAI),22621,,employees,2026,reported,,,https://en.wikipedia.org/wiki/SpaceX
+xai,xAI (SpaceXSI),1200,more than,"employees, hourly AI tutors included",March 2025,reported,"Old. More than 900 of them were tutors, and at least 500 data annotators were let go in September 2025.",spacex,https://en.wikipedia.org/wiki/SpaceXSI
+valor,Valor Equity Partners,19,more than,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://www.valorep.com/team
+cursor,Cursor / Anysphere (now Grok Build),300,more than,employees,December 2025,reported,,spacex,https://en.wikipedia.org/wiki/Cursor_(company)
+ssi,Safe Superintelligence,50,,employees,July 2025,reported,Wikipedia gives no source for this one.,,https://en.wikipedia.org/wiki/Safe_Superintelligence_Inc.
+thinking-machines,Thinking Machines Lab,100,,employees,January 2026,reported,,,https://en.wikipedia.org/wiki/Thinking_Machines_Lab
+reflection,Reflection AI,320,,employees,2026,reported,Wikipedia gives no source for this one. Other counts run from about 200 to 360.,,https://en.wikipedia.org/wiki/Reflection_AI
+mistral,Mistral AI,1000,more than,employees,July 2026,reported,,,https://en.wikipedia.org/wiki/Mistral_AI
+asml,ASML,44175,,employees,2025,reported,,,https://en.wikipedia.org/wiki/ASML
+ami-labs,AMI Labs,,,,,,No staff number found that we could trust.,,
+world-labs,World Labs,70,about,employees when AMD bought it,September 2026,reported,,amd,https://the-decoder.com/amd-buys-ai-world-model-startup-world-labs-for-8-2-billion/
+cohere,Cohere,450,more than,employees,August 2025,reported,,,https://en.wikipedia.org/wiki/Cohere
+schwarz-group,Schwarz Group,604000,,"employees, mostly in its Lidl and Kaufland shops",2025,reported,,,https://en.wikipedia.org/wiki/Schwarz_Group
+scale-ai,Scale AI,1200,,employees,July 2025,reported,,,https://en.wikipedia.org/wiki/Scale_AI
+meta,Meta Platforms,66775,,employees,September 2026,reported,"The whole company, as quoted by Wikipedia. Meta said “over 66,000”. Its AI unit had about 3,000 in October 2025, before cuts in May 2026.",,https://en.wikipedia.org/wiki/Meta_Platforms
+perplexity,Perplexity,979,about,employees,June 2026,reported,"An estimate by a data firm, not the company’s own number. Others go up to about 1,400.",,https://www.reveliolabs.com/companies/perplexity-ai/employees/
+cognition,Cognition,200,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Cognition_AI
+harvey,Harvey,1600,more than,employees,August 2026,confirmed,"The company wrote “just north of 1,600”.",,https://www.harvey.ai/blog/landing-a-job-at-harvey
+sierra,Sierra,500,about,employees,April 2026,reported,An estimate by a research firm.,,https://research.contrary.com/company/sierra
+figure,Figure,600,,employees,June 2026,reported,,,https://en.wikipedia.org/wiki/Figure_AI
+physical-intelligence,Physical Intelligence,319,about,employees,June 2026,reported,"An estimate by a data firm, not the company’s own number. Others run from about 80 to 400.",,https://www.reveliolabs.com/companies/physical-intelligence/employees
+black-forest-labs,Black Forest Labs,100,,employees,August 2026,reported,,,https://en.wikipedia.org/wiki/Black_Forest_Labs
+elevenlabs,ElevenLabs,1100,more than,employees,,reported,Wikipedia gives no date for this one.,,https://en.wikipedia.org/wiki/ElevenLabs
+databricks,Databricks,11000,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Databricks
+palantir,Palantir,4429,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Palantir
+hugging-face,Hugging Face,250,,employees,February 2025,reported,,,https://en.wikipedia.org/wiki/Hugging_Face
+groq,Groq,,,,,,"No number since the Nvidia deal, when its founder and others moved there.",,
+disruptive,Disruptive,,,,,,No staff number found that we could trust.,,
+prometheus,Prometheus,120,more than,employees,December 2025,reported,,,https://en.wikipedia.org/wiki/Project_Prometheus_(company)
+altimeter,Altimeter Capital,26,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Altimeter_Capital
+google-deepmind,Google DeepMind,6000,about,people in this unit of Google,August 2025,reported,"From the Wall Street Journal, as quoted by Wikipedia. Google does not publish a number.",alphabet,https://en.wikipedia.org/wiki/Google_DeepMind
+apple,Apple,166000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Apple_Inc.
+tesla,Tesla,134785,,employees,2025,reported,,,"https://en.wikipedia.org/wiki/Tesla,_Inc."
+ibm,IBM,264300,,employees,2025,reported,,,https://en.wikipedia.org/wiki/IBM
+salesforce,Salesforce,83334,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Salesforce
+inflection,Inflection AI,70,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Inflection_AI
+character-ai,Character.AI,,,,,,No staff number found that we could trust.,,
+windsurf,Windsurf,,,,,,Its staff are in Cognition’s number.,,
+adept,Adept,,,,,,No staff number found that we could trust.,,
+covariant,Covariant,,,,,,No staff number found that we could trust.,,
+manus,Manus (Butterfly Effect),100,about,"employees, mainly in Singapore",December 2025,reported,Before its sale to Meta was undone.,,https://en.wikipedia.org/wiki/Manus_(AI_agent)
+tsmc,TSMC (台積電),91353,,employees worldwide,February 2026,confirmed,"90,557 at the end of 2025.",,https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch5.pdf
+samsung,Samsung Electronics,259149,,employees of Samsung Electronics,2025,reported,,,https://en.wikipedia.org/wiki/Samsung_Electronics
+marvell,Marvell,7480,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Marvell_Technology
+mediatek,MediaTek (聯發科),22546,,employees,February 2025,reported,,,https://en.wikipedia.org/wiki/MediaTek
+blue-owl,Blue Owl,1365,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Blue_Owl_Capital
+pimco,Pimco,3195,more than,employees,,reported,,,https://en.wikipedia.org/wiki/PIMCO
+berkshire-hathaway,Berkshire Hathaway,387800,,"employees, the companies it owns included",2025,reported,,,https://en.wikipedia.org/wiki/Berkshire_Hathaway
+vanguard,Vanguard,20000,,employees,December 2025,reported,,,https://en.wikipedia.org/wiki/The_Vanguard_Group
+state-street,State Street,52626,,employees,2024,reported,,,https://en.wikipedia.org/wiki/State_Street_Corporation
+constellation,Constellation,15339,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Constellation_Energy
+talen,Talen Energy,2000,,employees,,reported,,,https://en.wikipedia.org/wiki/Talen_Energy
+bloom,Bloom Energy,2214,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Bloom_Energy
+nextera,NextEra Energy,16700,,employees,2024,reported,,,https://en.wikipedia.org/wiki/NextEra_Energy
+poolside,Poolside,,,,,,No staff number found that we could trust.,,
+nokia,Nokia,78005,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Nokia
+lumentum,Lumentum,10562,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Lumentum
+coherent,Coherent,30216,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Coherent_Corp.
+arm,Arm,9584,,employees,2026,reported,,softbank,https://en.wikipedia.org/wiki/Arm_Holdings
+intel,Intel,85100,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Intel
+qualcomm,Qualcomm,52000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Qualcomm
+micron,Micron,53000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Micron_Technology
+sk-hynix,SK Hynix,46863,,employees,2025,reported,,sk-group,https://en.wikipedia.org/wiki/SK_Hynix
+sk-group,SK Group (SK Inc / SK Square),117590,,"employees, the whole SK group",2024,reported,,,https://en.wikipedia.org/wiki/SK_Group
+kioxia,Kioxia,15400,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Kioxia
+sandisk,SanDisk,11000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Sandisk
+zeiss,Zeiss,47757,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Zeiss_(company)
+applied-materials,Applied Materials,41500,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Applied_Materials
+lam-research,Lam Research,23300,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Lam_Research
+kla,KLA,15000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/KLA_Corporation
+tokyo-electron,Tokyo Electron,20236,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Tokyo_Electron
+synopsys,Synopsys,24725,,employees,October 2026,reported,,,https://en.wikipedia.org/wiki/Synopsys
+cadence,Cadence,13800,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Cadence_Design_Systems
+vertiv,Vertiv,34000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Vertiv
+arista,Arista Networks,5115,,employees,December 2025,reported,,,https://en.wikipedia.org/wiki/Arista_Networks
+rapidus,Rapidus,1024,,employees,December 2025,confirmed,,,https://www.rapidus.inc/en/about/
+tsmc-arizona,TSMC Arizona / US build-out,3500,about,"employees at the Phoenix site, builders not counted",,reported,The article gives no date.,tsmc,https://www.abc15.com/news/local-news/tsmc-targets-veterans-for-high-tech-careers-at-expanding-phoenix-chip-plant
+taiwan-government,Taiwan government (Executive Yuan),,,,,,No staff number found that we could trust.,,
+taiwan-ndf,National Development Fund (國發基金),,,,,,"A pot of money, run by the government.",,
+taiwan-labor-pension,New Labor Pension Fund (勞動基金),,,,,,"A pot of money, run by a government office.",,
+norges-bank,Norway Government Pension Fund (NBIM),678,,employees of Norges Bank Investment Management,December 2025,confirmed,,,https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/
+tw-credit-guarantee,National Financing Guarantee Mechanism,,,,,,A pot of money. No staff of its own published.,,
+foxconn,Foxconn / Hon Hai (鴻海),826608,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Foxconn
+quanta,Quanta Computer (廣達),87415,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Quanta_Computer
+wistron,Wistron (緯創),68910,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Wistron
+wiwynn,Wiwynn (緯穎),15891,,employees,2025,confirmed,,wistron,https://www.wiwynn.com/esg/driven-people-with-shared-beliefs
+inventec,Inventec (英業達),31589,,"employees, the whole group",October 2020,reported,Old. Nothing newer found.,,https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A5%AD%E9%81%94
+pegatron,Pegatron (和碩),48507,,employees,,reported,,,https://en.wikipedia.org/wiki/Pegatron
+gigabyte,Gigabyte (技嘉),,,,,,"Two sources disagree: about 2,000 and about 7,500.",,
+asus,ASUS (華碩),17000,more than,employees,2025,reported,,,https://en.wikipedia.org/wiki/Asus
+ase,ASE Technology (日月光投控),65695,,employees,,reported,,,https://en.wikipedia.org/wiki/ASE_Group
+kyec,King Yuan Electronics (京元電),8600,more than,employees,February 2026,reported,Read in a search result. The page itself would not open.,,https://wantrich.chinatimes.com/news/20260207900129-420101
+delta-electronics,Delta Electronics (台達電),83000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Delta_Electronics
+umc,UMC (聯電),20000,about,employees,2025,reported,,,https://en.wikipedia.org/wiki/United_Microelectronics_Corporation
+globalwafers,GlobalWafers (環球晶),6729,,employees,,reported,The page gives no date.,,https://zh.wikipedia.org/wiki/%E7%92%B0%E7%90%83%E6%99%B6%E5%9C%93
+unimicron,Unimicron (欣興),32644,,employees,,reported,,,https://en.wikipedia.org/wiki/Unimicron
+accton,Accton (智邦),3242,,employees,,reported,,,https://en.wikipedia.org/wiki/Accton
+alchip,Alchip (世芯),574,,employees,2023,reported,Nothing newer found.,,https://en.wikipedia.org/wiki/Alchip
+guc,Global Unichip (創意),800,more than,employees,2021,reported,Old. Nothing newer found.,,https://zh.wikipedia.org/wiki/%E5%89%B5%E6%84%8F%E9%9B%BB%E5%AD%90
+aspeed,ASPEED (信驊),123,,employees,November 2024,reported,Wikipedia asks for a better source for this one.,,https://zh.wikipedia.org/wiki/%E4%BF%A1%E9%A9%8A%E7%A7%91%E6%8A%80
+powerchip,Powerchip / PSMC (力積電),,,,,,Only a number without a date or a source.,,
+nanya,Nanya Technology (南亞科),4300,about,employees,June 2026,reported,,formosa-plastics,https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%9E%E7%A7%91%E6%8A%80
+king-slide,King Slide (川湖),3000,more than,employees,August 2026,reported,,,https://zh.wikipedia.org/wiki/%E5%B7%9D%E6%B9%96%E7%A7%91%E6%8A%80
+chroma,Chroma ATE (致茂),,,,,,Only a number from 2019 without a source.,,
+avc,AVC (奇鋐),,,,,,No staff number found that we could trust.,,
+auras,Auras (雙鴻),,,,,,No staff number found that we could trust.,,
+fubon-group,Fubon group (蔡明忠、蔡明興),70000,more than,"employees, the whole Fubon group",December 2025,confirmed,,,https://www.fubon.com/financialholdings/about/download/CorporateProfile.pdf
+fubon-compute,Fubon Intelligent Computing (富邦智能運算),,,,,,No staff number found that we could trust.,,
+formosa-plastics,Formosa Plastics group (台塑),100000,about,"employees, the whole Formosa Plastics group",March 2026,confirmed,,,https://www.fpg.com.tw/tw/about
+cisco,Cisco,82400,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Cisco
+deepseek,DeepSeek,354,about,employees,June 2026,reported,"An estimate by a data firm, not the company’s own number. Another count from the same firm says 396.",,https://www.reveliolabs.com/companies/deepseek/employees
+high-flyer,High-Flyer (Huanfang Quant),160,,employees,August 2021,reported,Old. It may count only the research staff.,,https://en.wikipedia.org/wiki/High-Flyer
+catl,CATL,131988,,employees,2025,reported,,,https://en.wikipedia.org/wiki/CATL
+national-ai-fund,National AI Industry Investment Fund,,,,,,A pot of money. No staff of its own published.,,
+china-big-fund,Big Fund I (National IC Industry Investment Fund),,,,,,A pot of money. No staff of its own published.,,
+china-mobile,China Mobile,461345,,employees,2025,reported,,,https://en.wikipedia.org/wiki/China_Mobile
+citic-securities,CITIC Securities,27087,,employees,June 2026,reported,From a data firm that copies company filings.,,https://stockanalysis.com/quote/sha/600030/employees/
+monolith,Monolith,,,,,,No staff number found that we could trust.,,
+jd,JD.com,776682,,"employees, delivery staff included",2025,reported,,,https://en.wikipedia.org/wiki/JD.com
+netease,NetEase,25423,,employees,March 2026,reported,,,https://en.wikipedia.org/wiki/NetEase
+idg-capital,IDG Capital,300,more than,"people, its site says",December 2026,confirmed,,,https://www.idgcapital.com/
+zhipu,"Zhipu / Z.ai (Knowledge Atlas, 2513.HK)",981,,employees,June 2026,reported,,,https://eu.36kr.com/en/p/3965507243891976
+legend-capital,Legend Capital (Junlian),,,,,,No staff number found that we could trust.,,
+ant-group,Ant Group,16660,about,employees,,reported,,,https://en.wikipedia.org/wiki/Ant_Group
+capital-today,Capital Today (Xu Xin),,,,,,No staff number found that we could trust.,,
+tsinghua-asset,Tsinghua University asset companies,,,,,,No staff number found that we could trust.,,
+prosperity7,Prosperity7 (Aramco Ventures),36,,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,aramco,https://www.prosperity7vc.com/people
+minimax,MiniMax (0100.HK),415,,employees,December 2025,reported,,,https://en.wikipedia.org/wiki/MiniMax_Group
+mihoyo,miHoYo,5000,,employees,2022,reported,,,https://en.wikipedia.org/wiki/MiHoYo
+adia,Abu Dhabi Investment Authority,,,,,,Only numbers that disagree.,,
+hillhouse,Hillhouse,50,more than,investment staff,December 2026,confirmed,Its site says “over 50”. All staff together is not published.,,https://www.hillhouseinvestment.com/team/
+moonshot,Moonshot AI (Kimi),300,about,employees,June 2026,reported,,,https://eu.36kr.com/en/p/3873863132976388
+stepfun,StepFun,,,,,,"Only an undated count of its researchers, about 150, has been published.",,
+01ai,01.AI,100,more than,employees,November 2023,reported,Old. Nothing newer found.,,https://en.wikipedia.org/wiki/01.AI
+hangzhou-government,Hangzhou state investors,,,,,,No staff number found that we could trust.,,
+baichuan,Baichuan Intelligence,200,fewer than,employees,July 2026,reported,"The source says fewer than 200, down from a peak of 450 to 500.",,https://www.tmtpost.com/8082100.html
+modelbest,ModelBest,,,,,,No staff number found that we could trust.,,
+china-telecom,China Telecom,277911,,employees of the listed company,December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/quote/hkg/0728/employees/
+boyu,Boyu Capital,,,,,,No staff number found that we could trust.,,
+china-government,Chinese central government (State Council),,,,,,No staff number found that we could trust.,,
+bytedance,ByteDance,120000,about,"employees, all of ByteDance",August 2025,reported,,,https://en.wikipedia.org/wiki/ByteDance
+tiktok-usds,TikTok USDS Joint Venture,,,,,,No staff number found that we could trust.,,
+silver-lake,Silver Lake,,,,,,No staff number found that we could trust.,,
+alibaba,Alibaba Group,124320,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Alibaba_Group
+tencent,Tencent,115849,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Tencent
+prosus,Prosus / Naspers (via MIH),20882,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Prosus
+baidu,Baidu,33500,,"employees, all of Baidu",December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/bidu/employees/
+kunlunxin,Kunlunxin,,,,,,No staff number found that we could trust.,,
+xiaomi,Xiaomi,56531,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Xiaomi
+shunwei,Shunwei Capital,,,,,,No staff number found that we could trust.,,
+meituan,Meituan,110000,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Meituan
+huawei,Huawei,213000,about,employees,December 2025,reported,"About 114,000 of them work in research, Huawei says.",,https://en.wikipedia.org/wiki/Huawei
+huawei-union,Huawei employee union (shareholding scheme),,,,,,Its members are Huawei’s own staff who hold shares.,,
+cambricon,Cambricon,1107,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688256
+iflytek,iFlytek,16818,,employees,December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/quote/she/002230/employees/
+sensetime,SenseTime (0020.HK),2668,,employees,June 2026,reported,From a data firm that copies company filings.,,https://stockanalysis.com/quote/hkg/0020/employees/
+unitree,Unitree (688836.SS),516,,employees,,reported,The page gives no date.,,https://basic.10jqka.com.cn/688836/company.html
+agibot,AgiBot (Zhiyuan),1500,about,employees,August 2026,reported,,,https://m.jiemian.com/article/14873889.html
+galbot,Galbot,,,,,,No staff number found that we could trust.,,
+hongshan,HongShan (HSG),300,,employees,2026,reported,,,https://en.wikipedia.org/wiki/HSG_(investment_firm)
+zhenfund,ZhenFund,,,,,,No staff number found that we could trust.,,
+5y-capital,5Y Capital,16,more than,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://www.5ycap.com/en/team
+qiming,Qiming Venture Partners,39,more than,investors on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://www.qimingvc.com/en/team
+susquehanna,Susquehanna (SIG),3500,more than,employees,2026,reported,,,https://en.wikipedia.org/wiki/Susquehanna_International_Group
+central-st-commission,Central Science and Technology Commission,,,,,,No staff number found that we could trust.,,
+china-mof,Ministry of Finance,,,,,,No staff number found that we could trust.,,
+miit,Ministry of Industry and Information Technology (MIIT),725,,jobs at the ministry’s headquarters,October 2023,reported,,,https://news.sciencenet.cn/htmlnews/2023/10/510145.shtm
+ndrc,National Development and Reform Commission (NDRC),,,,,,No staff number found that we could trust.,,
+cac,Cyberspace Administration of China (CAC),,,,,,It does not publish its staff number.,,
+china-big-fund-ii,Big Fund II,,,,,,A pot of money. No staff of its own published.,,
+china-big-fund-iii,Big Fund III,,,,,,A pot of money. No staff of its own published.,,
+vc-guidance-fund,National Venture Capital Guidance Fund,,,,,,A pot of money. No staff of its own published.,,
+cdb-capital,CDB Capital (China Development Bank Financial),,,,,,No staff number found that we could trust.,,
+shanghai-guosheng,Shanghai Guosheng Group,,,,,,No staff number found that we could trust.,,
+china-state-banks,China's six big state banks,1854400,about,employees at the six banks together,December 2025,reported,,,https://finance.ifeng.com/c/8sBYymDmF3x
+china-tobacco,China National Tobacco Corporation,516000,about,average on-post employees,2019,reported,"Old. From the finance ministry, as reported by the National Business Daily.",,https://www.nbd.com.cn/articles/2021-01-08/1593095.html
+shanghai-government,Shanghai state capital (Guotou and city funds),,,,,,No staff number found that we could trust.,,
+beijing-government,Beijing municipal government,,,,,,No staff number found that we could trust.,,
+shenzhen-government,Shenzhen municipal government (SASAC),,,,,,No staff number found that we could trust.,,
+hefei-government,Hefei and Anhui state capital,,,,,,No staff number found that we could trust.,,
+china-local-power,"Gansu, Guizhou and Inner Mongolia governments",,,,,,No staff number found that we could trust.,,
+china-unicom,China Unicom,237251,,employees of the listed company,December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/quote/sha/600050/employees/
+smic,SMIC,19952,,employees,December 2025,reported,From a data firm that copies company filings.,,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688981
+smsc,SMIC South (SMSC),,,,,,Its staff are in SMIC’s number.,,
+cict,China Information and Communication Technology Group (CICT/Datang),,,,,,No staff number found that we could trust.,,
+hua-hong,Hua Hong Semiconductor,7628,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688347
+sicarrier,SiCarrier,,,,,,No staff number found that we could trust.,,
+szmii,Shenzhen Major Industry Investment Group,,,,,,No staff number found that we could trust.,,
+swaysure,SwaySure Technology,,,,,,No staff number found that we could trust.,,
+pengxinxu,Pengxinxu (PXW),,,,,,No staff number found that we could trust.,,
+cxmt,CXMT (ChangXin Memory),19298,,employees,December 2025,reported,From a data firm that copies company filings.,,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688825
+gigadevice,GigaDevice,2458,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH603986
+ymtc,YMTC (Changjiang Storage Holding),15422,,"employees, Wuhan Xinxin included",March 2026,confirmed,,,https://pdf.dfcfw.com/pdf/H2_AN202608211828282178_1.pdf
+cas-suanyuan,Zhongke Suanyuan (CAS asset company),,,,,,No staff number found that we could trust.,,
+moore-threads,Moore Threads,1274,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688795
+metax,MetaX,925,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688802
+biren,Biren Technology,910,,employees,June 2026,reported,From a data firm that copies company filings.,,https://stockanalysis.com/quote/hkg/6082/employees/
+enflame,Enflame (Suiyuan),838,,employees,December 2025,reported,From a data firm that copies company filings.,,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688801
+hygon,Hygon,3333,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688041
+sugon,Sugon (Dawning Information),6025,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH603019
+chengdu-government,Chengdu state investment groups,,,,,,No staff number found that we could trust.,,
+naura,Naura Technology,21101,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ002371
+beijing-electronics,Beijing Electronics Holding,,,,,,No staff number found that we could trust.,,
+amec,AMEC,2963,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688012
+piotech,Piotech,2049,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688072
+smee,SMEE,,,,,,No staff number found that we could trust.,,
+magnetar,Magnetar,260,,employees,,reported,,,https://en.wikipedia.org/wiki/Magnetar_Capital
+nebius,Nebius Group,1543,,employees,December 2025,reported,"From a data firm that copies company filings. Wikipedia says 1,371 for the same year.",,https://stockanalysis.com/stocks/nbis/employees/
+crusoe,Crusoe,1800,more than,employees,September 2026,confirmed,,,https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding
+atreides,Atreides Management,,,,,,No staff number found that we could trust.,,
+lambda,Lambda,831,about,employees,October 2026,reported,An estimate from LinkedIn profiles.,,https://akta.pro/research-library/top-15-neocloud-players-by-momentum
+nscale,Nscale,1000,about,employees,,reported,,,https://en.wikipedia.org/wiki/Nscale
+aker,Aker ASA,,,,,,"Only an old number, 28,000 in 2020, for all its companies together.",,
+third-point,Third Point,,,,,,No staff number found that we could trust.,,
+fluidstack,Fluidstack,,,,,,"Only estimates that disagree, from under 50 to about 600.",,
+jane-street,Jane Street,3000,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Jane_Street_Capital
+iren,IREN,685,,employees,June 2026,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/iren/employees/
+cipher,Cipher Mining,66,,employees,December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/cifr/employees/
+terawulf,TeraWulf,141,,employees,December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/wulf/employees/
+applied-digital,Applied Digital,256,,employees,May 2026,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/apld/employees/
+macquarie,Macquarie,20600,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Macquarie_Group
+firmus,Firmus Technologies,,,,,,No staff number found that we could trust.,,
+together-ai,Together AI,,,,,,Only estimates that disagree.,,
+aramco-ventures,Aramco Ventures,23,more than,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,aramco,https://aramcoventures.com/our-team/
+aip,AI Infrastructure Partnership (AIP),,,,,,A partnership of other firms. It publishes no staff of its own.,,
+aligned,Aligned Data Centers,,,,,,No staff number found that we could trust.,,
+vantage,Vantage Data Centers,,,,,,"Only estimates that disagree, from about 1,400 to 2,600.",,
+digital-realty,Digital Realty,4282,,full-time employees,December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/dlr/employees/
+equinix,Equinix,13716,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Equinix
+related-digital,Related Digital,,,,,,"Only the number for its parent, Related Companies, is published.",,
+hyperion-jv,Meta Hyperion JV (Beignet),7500,more than,builders expected on site at the peak,seen December 2026,confirmed,"A forecast by Meta. It expects 1,000 jobs once the site is running.",,https://datacenters.atmeta.com/richland-parish-data-center/
+el-paso-jv,Meta El Paso JV (Sopaipilla),4000,more than,builders expected on site at the peak,seen December 2026,confirmed,A forecast by Meta. It expects more than 300 jobs once the site is running.,,https://datacenters.atmeta.com/us-locations/
+apollo,Apollo Global Management,6140,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Apollo_Global_Management
+kkr,KKR,5043,,employees,December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/kkr/employees/
+helix,Helix Digital Infrastructure,,,,,,No staff number found that we could trust.,,
+ares,Ares Management,4200,,employees,November 2025,reported,,,https://en.wikipedia.org/wiki/Ares_Management
+jpmorgan,JPMorgan Chase,318512,,employees,2026,reported,,,https://en.wikipedia.org/wiki/JPMorgan_Chase
+morgan-stanley,Morgan Stanley,83000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Morgan_Stanley
+goldman-sachs,Goldman Sachs,47400,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Goldman_Sachs
+mufg,MUFG,150800,,"employees, the whole group",2025,reported,,,https://en.wikipedia.org/wiki/MUFG
+smbc,SMBC,112800,,"employees, the whole group",2026,reported,,,https://en.wikipedia.org/wiki/SMBC_Group
+mizuho,Mizuho,52400,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Mizuho_Financial_Group
+bank-of-america,Bank of America,213000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Bank_of_America
+citigroup,Citigroup,229000,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Citigroup
+ai-debt-market,AI debt market (2025-26),,,,,,"A market, not a workplace.",,
+vistra,Vistra,6850,,employees,December 2024,reported,,,https://en.wikipedia.org/wiki/Vistra_Corp.
+ge-vernova,GE Vernova,70000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/GE_Vernova
+oklo,Oklo,200,more than,employees,2026,reported,,,https://en.wikipedia.org/wiki/Oklo_Inc.
+ampere,Ampere Computing,1500,,employees,2024,reported,,softbank,https://en.wikipedia.org/wiki/Ampere_Computing
+abb-robotics,ABB Robotics,7000,about,employees in this unit of ABB,October 2025,reported,,abb,https://en.wikipedia.org/wiki/ABB
+digitalbridge,DigitalBridge,303,,employees,June 2026,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/dbrg/employees/
+g42,G42,25000,,employees,2024,reported,,,https://en.wikipedia.org/wiki/G42_(company)
+mubadala,Mubadala,,,,,,"Only a data firm’s estimate that contradicts itself, about 2,100.",,
+limad,L'imad Holding (absorbed ADQ),,,,,,No staff number found that we could trust.,,
+world-liberty-financial,World Liberty Financial,,,,,,No staff number found that we could trust.,,
+pif,Public Investment Fund (PIF),2962,,employees,December 2024,reported,"A summary of its 2025 report gives 3,321. We could not open that report.",,https://www.argaam.com/en/article/articledetail/id/1836258
+humain,HUMAIN,,,,,,No staff number found that we could trust.,,
+aramco,Saudi Aramco,76000,more than,employees,2026,reported,,,https://en.wikipedia.org/wiki/Saudi_Aramco
+qia,Qatar Investment Authority,,,,,,No staff number found that we could trust.,,
+kia,Kuwait Investment Authority,,,,,,No staff number found that we could trust.,,
+gic,GIC,1500,about,employees,,reported,,,https://en.wikipedia.org/wiki/GIC_(sovereign_wealth_fund)
+cppib,CPP Investments,2084,,employees,March 2026,confirmed,,,https://www.cppinvestments.com/wp-content/uploads/attachments/CPP-Investments-F26-Annual-Report-English.pdf
+otpp,Ontario Teachers' Pension Plan,2000,more than,employees,,reported,,,https://en.wikipedia.org/wiki/Ontario_Teachers'_Pension_Plan
+korea-nps,Korea National Pension Service,,,,,,Nothing newer than 2014 found.,,
+capital-group,Capital Group,7500,,employees,2020,reported,Old. Nothing newer found.,,https://en.wikipedia.org/wiki/Capital_Group_Companies
+d1-capital,D1 Capital Partners,65,,employees,2022,reported,,,https://en.wikipedia.org/wiki/D1_Capital_Partners
+tiger-global,Tiger Global,162,,employees,2022,reported,,,https://en.wikipedia.org/wiki/Tiger_Global_Management
+situational-awareness,Situational Awareness LP,,,,,,No staff number found that we could trust.,,
+calpers,CalPERS,2843,,employees,2024,reported,,,https://en.wikipedia.org/wiki/CalPERS
+utimco,UTIMCO,,,,,,No staff number found that we could trust.,,
+sanabil,Sanabil Investments,,,,,,No staff number found that we could trust.,,
+founders-fund,Founders Fund,38,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Founders_Fund
+lightspeed,Lightspeed Venture Partners,104,,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://lsvp.com/team/
+greenoaks,Greenoaks,,,,,,No staff number found that we could trust.,,
+general-catalyst,General Catalyst,250,more than,employees,,reported,,,https://en.wikipedia.org/wiki/General_Catalyst
+iconiq,ICONIQ,500,,employees,2024,reported,,,https://en.wikipedia.org/wiki/Iconiq_Capital
+menlo-ventures,Menlo Ventures,34,,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://menlovc.com/team/
+spark-capital,Spark Capital,18,,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://www.sparkcapital.com/team
+kleiner-perkins,Kleiner Perkins,32,,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://www.kleinerperkins.com/people/
+accel,Accel,99,,investors and specialists on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number. Wikipedia says 300 for 2024.,,https://www.accel.com/team
+benchmark,Benchmark,,,,,,No staff number found that we could trust.,,
+bessemer,Bessemer Venture Partners,151,,employees,2022,reported,,,https://en.wikipedia.org/wiki/Bessemer_Venture_Partners
+y-combinator,Y Combinator,113,,people on its team page,December 2026,confirmed,We counted the people on its own team page. The firm gives no staff number.,,https://www.ycombinator.com/people
+trump-admin,Trump administration (White House),377,,people in the White House Office,,reported,Wikipedia gives no date.,us-government,https://en.wikipedia.org/wiki/White_House_Office
+us-commerce,US Department of Commerce,41000,about,federal employees,May 2026,reported,,us-government,https://usafacts.org/explainers/what-does-the-us-government-do/agency/us-department-of-commerce/
+us-doe,US Department of Energy,13000,about,federal employees. The national labs’ contractors are not counted,May 2026,reported,,us-government,https://usafacts.org/explainers/what-does-the-us-government-do/agency/us-department-of-energy/
+us-congress,US Congress,535,,voting members. Their staff are not counted,December 2026,reported,,us-government,https://en.wikipedia.org/wiki/United_States_Congress
+xlight,xLight,,,,,,No staff number found that we could trust.,,
+vulcan-elements,Vulcan Elements,30,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Vulcan_Elements
+usa-rare-earth,USA Rare Earth,132,,employees,December 2025,reported,From a data firm that copies company filings.,,https://stockanalysis.com/stocks/usar/employees/
+anderon,Anderon (IBM),,,,,,No staff number found that we could trust.,,
+sandboxaq,SandboxAQ,,,,,,No staff number found that we could trust.,,
+globalfoundries,GlobalFoundries,14000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/GlobalFoundries
+texas-instruments,Texas Instruments,34000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Texas_Instruments
+amkor,Amkor Technology,28700,,employees,2023,reported,,,https://en.wikipedia.org/wiki/Amkor_Technology
+megaspeed,Megaspeed,,,,,,No staff number found that we could trust.,,
+meta-atep,American Technology Excellence Project (Meta PAC),,,,,,A campaign fund. No staff number published.,,
+america-pac,America PAC,,,,,,A campaign fund. No staff number published.,,
+senate-leadership-fund,Senate Leadership Fund,,,,,,A campaign fund. No staff number published.,,
+congressional-leadership-fund,Congressional Leadership Fund,,,,,,A campaign fund. No staff number published.,,
+white-house-ballroom,White House ballroom fund,,,,,,A pot of money. No staff of its own published.,,
+trump-inaugural,Trump 2025 inaugural committee,,,,,,A pot of money. No staff of its own published.,,
+federal-lobbying,US federal lobbying (LDA spend),,,,,,"A total, not a workplace.",,
+trump-family-entities,Trump family business entities,,,,,,No staff number found that we could trust.,,
+binance,Binance,5000,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Binance
+uae-government,United Arab Emirates government,,,,,,No staff number found that we could trust.,,
+saudi-government,Saudi government,,,,,,No staff number found that we could trust.,,
+uk-government,UK government,558000,,civil servants,March 2026,reported,,,https://www.civilserviceworld.com/professions/article/civil-service-headcount-rises-to-524000
+uk-aisi,UK AI Security Institute,243,,"staff, 109 of them in technical jobs",October 2026,reported,"From an answer to the UK parliament, as copied by a tracker.",uk-government,https://aisi.accelerate-europe.org/
+uk-sovereign-ai,UK Sovereign AI Unit,,,,,,No staff number found that we could trust.,,
+isambard-ai,Isambard-AI,,,,,,"A computer, run by the University of Bristol.",,
+eu-commission,European Commission,33000,about,staff,2026,confirmed,,,https://commission.europa.eu/about/organisation/commission-staff_en
+eu-gigafactories,EU AI Gigafactories programme,,,,,,A pot of money. No staff of its own published.,,
+france-government,French government,2589000,about,"state employees: teachers, police and soldiers included",December 2024,confirmed,,,https://www.insee.fr/fr/statistiques/2493501
+bpifrance,Bpifrance,2289,,employees,,reported,,,https://en.wikipedia.org/wiki/Bpifrance
+campus-ai-france,Campus AI (France),1100,,jobs planned on the site by 2039,,reported,"A plan, not a count.",,https://fr.wikipedia.org/wiki/Campus_IA
+germany-government,German government,500000,about,"federal staff, soldiers included",2022,reported,,,https://de.wikipedia.org/wiki/Bundesverwaltung_(Deutschland)
+netherlands-government,Netherlands government,,,,,,No staff number found that we could trust.,,
+japan-government,Japanese government (METI),8080,,"jobs at METI, the industry ministry, and its agencies",June 2024,reported,,,https://ja.wikipedia.org/wiki/%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E7%9C%81
+korea-government,Korean government,,,,,,Nothing newer than 2016 found in a page we could read.,,
+korea-growth-fund,Korea National Growth Fund,,,,,,A pot of money. No staff of its own published.,,
+furiosaai,FuriosaAI,212,about,employees,August 2026,reported,"An estimate by a data firm, not the company’s own number. Read in a search result.",,https://thevc.kr/FuriosaAI
+upstage,Upstage,208,about,employees,July 2026,reported,"An estimate by a data firm, not the company’s own number. Read in a search result.",,https://thevc.kr/upstage
+india-government,Government of India,5000000,about,central government employees,November 2025,reported,Rounded. The page does not say if soldiers are included.,,https://en.wikipedia.org/wiki/Pay_Commission
+reliance,Reliance Industries,419911,,"employees, all its businesses",2026,reported,,,https://en.wikipedia.org/wiki/Reliance_Industries
+adani,Adani Group,36000,about,employees,2024,reported,,,https://en.wikipedia.org/wiki/Adani_Group
+tata,Tata Group (TCS),1160125,,"employees, the whole Tata group",2026,reported,,,https://en.wikipedia.org/wiki/Tata_Group
+canada-government,Government of Canada,345282,,"federal employees, without the military",March 2026,confirmed,,,https://www.canada.ca/en/treasury-board-secretariat/services/innovation/human-resources-statistics/population-federal-public-service.html
+israel-government,Government of Israel,,,,,,No staff number found that we could trust.,,
+indiaai-mission,IndiaAI Mission,,,,,,No staff number found that we could trust.,,
+tsmc-officers,TSMC officers,,,,,,27 people.,,
+project-jupiter,Project Jupiter,,,,,,No staff number found that we could trust.,,
+waymo,Waymo,2500,,employees,2025,reported,,alphabet,https://en.wikipedia.org/wiki/Waymo
+kling-ai,Kling AI (可灵),,,,,,"Its own team is not published. Its parent, Kuaishou, has about 25,000 people.",,
+decart,Decart,60,more than,employees,August 2025,reported,,,https://en.wikipedia.org/wiki/Decart
+modexus,Modexus Solutions,,,,,,No staff number found that we could trust.,,
+surge-ai,Surge AI,110,,employees,June 2025,reported,,,https://en.wikipedia.org/wiki/Surge_AI
+anduril,Anduril,7000,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Anduril_Industries
+innolight,Zhongji Innolight (中际旭创),11625,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ300308
+lenovo,Lenovo (联想),72000,,employees,March 2025,reported,,,https://en.wikipedia.org/wiki/Lenovo
+inspur,Inspur (浪潮信息),6896,,"employees of the listed company, IEIT Systems",December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ000977
+energy-capital-partners,Energy Capital Partners,81,,employees,2023,reported,,,https://en.wikipedia.org/wiki/Energy_Capital_Partners
+anthropic-employees,Anthropic staff,,,,,,"See Anthropic: about 5,300 people in September 2026.",,
+recursive,Recursive Superintelligence,25,more than,researchers and engineers,May 2026,reported,,,https://thenextweb.com/news/recursive-superintelligence-self-improving-ai-funding
+ricursive,Ricursive Intelligence,30,more than,employees,,reported,,,https://en.wikipedia.org/wiki/Ricursive
+anthropic-public-benefit-fund,Anthropic Public Benefit Fund,,,,,,A pot of shares for giving. It publishes no staff.,,
+ftc,Federal Trade Commission,1100,,funded full-time jobs,2026,reported,"It asked Congress for 1,183 for 2027.",us-government,https://natlawreview.com/article/ftc-submits-budget-request-fy-2027-and-says-most-mergers-benefit-economy
+lone-star-rising,Lone Star Rising,,,,,,A campaign fund. No staff number published.,,
+mbzuai,Mohamed bin Zayed University of AI,284,more than,professors and researchers,May 2025,reported,,,https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_University_of_Artificial_Intelligence
+dell,Dell Technologies,97000,,employees,2026,reported,,,https://en.wikipedia.org/wiki/Dell_Technologies
+supermicro,Supermicro,7000,about,employees,2026,reported,,,https://en.wikipedia.org/wiki/Supermicro
+ftx,FTX,300,,employees before it collapsed,2022,reported,,,https://en.wikipedia.org/wiki/FTX
+1789-capital,1789 Capital,8,,employees,2025,reported,,,https://en.wikipedia.org/wiki/1789_Capital
+stargate-uae,Stargate UAE,5000,more than,builders on site for the first 200 megawatts,December 2025,reported,,,https://www.thenationalnews.com/business/2025/12/05/stargate-uaes-first-phase-to-be-completed-in-third-quarter-of-2026/
+california,State of California,246000,about,state employees,August 2026,reported,,us-states,https://www.abridged.org/news/how-to-find-a-state-job/
+naver,NAVER,5047,,employees,2025,reported,,,https://en.wikipedia.org/wiki/Naver_Corporation
+hyundai,Hyundai Motor Group,250000,about,"employees, the whole Hyundai Motor Group",June 2025,confirmed,,,https://www.hyundai.com/worldwide/en/newsroom/detail/0000000976
+ibiden,Ibiden,12958,,"employees, the whole group",March 2022,reported,Old. Nothing newer found.,,https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%93%E3%83%87%E3%83%B3
+advantest,Advantest,7241,,"employees, the whole group",March 2026,reported,,,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88
+shanghai-electric,Shanghai Electric,43074,,employees,December 2025,reported,"From a data firm that copies company filings. It gives no date, so the end of 2025 is our reading.",,https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH601727
+china-public-grants,Chinese state grants (payer not named),,,,,,"A label for grants, not a workplace.",,
+us-public-pensions,US state and local pension funds,,,,,,"Many funds together. Their savers are teachers, police, firefighters and other public workers.",,
+pjm,"PJM, the biggest US power grid",,,,,,No staff number found that we could trust.,,
+us-states,US states,5484000,,"people employed by all 50 states and Washington DC, universities included",November 2026,reported,,,https://fred.stlouisfed.org/series/CES9092000001
