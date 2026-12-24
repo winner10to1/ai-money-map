@@ -8,6 +8,7 @@ Who pays for AI, who decides, and who gets paid. It is a big pinboard of 623 peo
 |---|---|
 | **The map** | https://winner10to1.github.io/ai-money-map/ |
 | **The story, on its own site** | https://the-ai-money-map.pages.dev/ |
+| **The film, ten minutes** | https://the-ai-money-map.pages.dev/#film |
 | **What drives AI that improves itself** | https://winner10to1.github.io/ai-money-map/rsi/ |
 
 Figures are as of 23 December 2026. This is not investment advice.
@@ -36,11 +37,12 @@ Claude, an AI made by Anthropic, did the research and built this. **Anthropic is
 
 | Folder | What it holds |
 |---|---|
-| `docs/` | The map. `data.json` is all the data, `index.html` is the whole page, with no libraries. |
+| `docs/` | The map. `data.json` is all the data, `index.html` is the whole page, with no libraries. The film is in `docs/video/`. |
 | `docs/rsi/` | The page about AI that improves itself. |
 | `dev-site/` | The front page of the second site. |
 | `data/` | The same data as five spreadsheets (CSV): cards, facts, strings, headcounts, history. |
 | `tools/` | Python scripts that build the pages, check the data and check the links. |
+| `video/` | The film's script, drawings, music and sound, all as code. [How it was made](video/README.md). |
 
 My raw research notes are not here, because they hold claims that were corrected later. Neither are saved copies of other people's pages.
 

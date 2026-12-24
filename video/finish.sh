@@ -1,0 +1,6 @@
+# Joins the parts, adds the sound and makes the files for YouTube and for the websites
+set -e; cd out; for p in 00 01 02 03 04 05 06 07 08 09 10 11; do [ -f parts/p$p.mp4.ok ] || { echo "part $p is missing"; exit 1; }; echo "file 'parts/p$p.mp4'"; done > parts.txt
+CT="-colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv"
+ffmpeg -y -v error -f concat -safe 0 -i parts.txt -i final.wav -map 0:v -map 1:a -vf "scale=2560:1440:flags=lanczos,format=yuv420p" -c:v h264_nvenc -preset p7 -tune hq -profile:v high -rc vbr -multipass fullres -b:v 13M -maxrate 28M -bufsize 40M -spatial-aq 1 -temporal-aq 1 -bf 3 -g 48 $CT -c:a aac -b:a 320k -ar 48000 -shortest -movflags +faststart yt.mp4 &
+A=$!; ffmpeg -y -v error -f concat -safe 0 -i parts.txt -i final.wav -map 0:v -map 1:a -vf "scale=1280:720:flags=lanczos,hqdn3d=1.5:1.5:4:4,format=yuv420p" -c:v libx264 -preset medium -crf 25 -maxrate 1600k -bufsize 4M -profile:v high -g 96 $CT -c:a aac -b:a 128k -ar 48000 -shortest -movflags +faststart web.mp4 &
+B=$!; wait $A; wait $B; ls -la yt.mp4 web.mp4 | awk '{print $5/1e6 " MB",$9}'; for f in yt.mp4 web.mp4; do ffprobe -v error -show_entries format=duration,bit_rate:stream=codec_name,width,height,nb_frames -of csv=p=0 $f | tr '\n' ' '; echo; done

@@ -55,7 +55,8 @@ O=[n for n in d['nodes'] if n.get('ppl',{}).get('n') is not None]
 TOT=sum(n['ppl']['n'] for n in O if n['ppl']['g'] in('tech','money','chip','cloud','lab') and 'in' not in n['ppl']);LAB=sum(n['ppl']['n'] for n in O if n['ppl']['g']=='lab')
 assert 15.5e6<TOT<16.5e6 and 44500<LAB<45500,(TOT,LAB)
 FUN='<ul class="fun"><li><b>16 million</b><span>people work at the companies and funds on the map. Most of them have nothing to do with AI.</span></li><li><b>45,000</b><span>work at the AI labs and start-ups.</span></li><li><b>15</b><span>are the founders who can outvote everyone else at six of the ten companies below.</span></li></ul><p class="half"><a href="map/#people">See every headcount, with its source</a></p>'
-film=f'<section class="band film"><div class="in"><h2>Watch it</h2><video controls preload="metadata" poster="img/video.jpg" src="{esc(VIDEO)}"></video></div></section>' if VIDEO else ''
+film=f'<section class="band film" id="film"><div class="in"><h2>The film</h2><p>The same story in ten minutes, told by a paper detective. The voice is made by a computer, and Claude, an AI made by Anthropic, wrote the script.</p><video controls preload="metadata" poster="img/video.jpg" src="{esc(VIDEO)}"><track kind="captions" srclang="en" label="English" src="img/film.vtt"></video></div></section>' if VIDEO else ''
+FNAV,FGO=('<a href="#film">The film</a>','<a class="b" href="#film">Watch the film</a>') if VIDEO else ('','')
 page=f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -100,9 +101,9 @@ footer{{background:#141212;color:var(--dim);padding:26px 0 40px;font-size:16px}}
 </style>
 </head>
 <body>
-<header><div class="in"><b>Who pays for AI?</b><nav><a href="#you">Where you come in</a><a href="#story">The story</a><a href="#votes">Who decides</a><a href="rsi/">Self-improving AI</a><a href="map/">The map</a><a href="{REPO}">GitHub</a></nav></div></header>
+<header><div class="in"><b>Who pays for AI?</b><nav>{FNAV}<a href="#you">Where you come in</a><a href="#story">The story</a><a href="#votes">Who decides</a><a href="rsi/">Self-improving AI</a><a href="map/">The map</a><a href="{REPO}">GitHub</a></nav></div></header>
 <main>
-<div class="in hero"><div><h1>Who pays for AI?</h1><p>ChatGPT is free for most people. Somebody still pays for every answer. This is who, how much, and who decides: from a $7,500 grant in 1955 to about $900 billion promised by one company, Anthropic, in 2026.</p><div class="go"><a class="b p" href="map/">Open the map</a><a class="b" href="#story">Read the story</a></div></div>
+<div class="in hero"><div><h1>Who pays for AI?</h1><p>ChatGPT is free for most people. Somebody still pays for every answer. This is who, how much, and who decides: from a $7,500 grant in 1955 to about $900 billion promised by one company, Anthropic, in 2026.</p><div class="go"><a class="b p" href="map/">Open the map</a>{FGO}<a class="b" href="#story">Read the story</a></div></div>
 <a class="photo" href="map/"><i class="pin"></i><img src="img/board.jpg" width="1600" height="895" alt="A dark pinboard of several hundred paper cards joined by red string, sorted into governments, funders, AI labs, big tech, banks, chip makers, Taiwan and China."><span>The map has {len(d["nodes"])} people, companies, funds and governments, joined by {len(d["edges"]):,} strings. Tap any of them to see the figures and where they come from.</span></a></div>
 {film}
 <section class="band you" id="you"><div class="in"><h2>The short answer: partly, you do</h2><p>Most people who use ChatGPT pay nothing, and the company behind it loses money. Big tech, banks, funds and governments fill the gap. But some of their money came from ordinary people first.</p><ul><li class="me"><i class="pin"></i><b>You</b><p>Not every string here will be yours, and nobody publishes the total.</p></li>{YOU}</ul></div></section>

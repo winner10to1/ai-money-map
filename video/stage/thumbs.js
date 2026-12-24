@@ -1,0 +1,18 @@
+'use strict';
+// Thumbnails: three pictures made from the same paper as the film
+const wallBg=(g,cx=960,cy=460,r=1150,c='#6b5a4c')=>{g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#1b1817';g.fillRect(0,0,W,H);const p=g.createPattern(wallTile,'repeat');g.fillStyle=p;g.globalAlpha=.7;g.fillRect(0,0,W,H);g.globalAlpha=.22;g.fillStyle=g.createPattern(deep,'repeat');g.fillRect(0,0,W,H);g.globalAlpha=1;const a=g.createRadialGradient(cx,cy,60,cx,cy,r);a.addColorStop(0,c+'cc');a.addColorStop(.5,c+'44');a.addColorStop(1,'#00000000');g.fillStyle=a;g.fillRect(0,0,W,H);const v=g.createRadialGradient(cx,cy,r*.45,cx,cy,r*1.15);v.addColorStop(0,'#00000000');v.addColorStop(1,'#000000bb');g.fillStyle=v;g.fillRect(0,0,W,H)};
+// Big letters that stay readable at the size of a postage stamp
+const shout=(g,t,x,y,s,{c='#fff',o='#120d0c',w=.16,rot=0,f=SANS,al='center',sh=1}={})=>{g.save();g.translate(x,y);g.rotate(rot);g.font=`${f==MARK?400:700} ${s}px ${f}`;g.textAlign=al;g.textBaseline='middle';g.lineJoin='round';if(sh){g.shadowColor='#000c';g.shadowBlur=s*.12;g.shadowOffsetY=s*.06}g.strokeStyle=o;g.lineWidth=s*w;g.strokeText(t,0,0);g.shadowColor='transparent';g.fillStyle=c;g.fillText(t,0,0);g.restore()};
+const T9={
+ A(g){wallBg(g,1240,480,1150,'#8a6f58');const s=receipt('thA',[['1 answer','$0.00',44],['','',4]],760,900,'ChatGPT');
+   g.save();g.translate(1300,500);g.rotate(.045);g.scale(1.12,1.12);blit(g,S('billA',760,900,g=>{const p=new Path2D();p.moveTo(0,0);p.lineTo(760,0);p.lineTo(760,900);for(let x=760;x>1;x-=760/18){p.lineTo(x-760/36,872);p.lineTo(x-760/18,900)}p.closePath();PP(g,p,'#fffdf6',{rim:0,t:.5});text(g,'YOUR BILL',380,44,{f:TYPE,s:104,al:'center'});ln(g,'M40 176 L720 176','#6f685e',7,[22,18]);text(g,'$0.00',380,196,{f:TYPE,s:252,al:'center'})},1.6,40),0,0);g.restore();
+   detective(g,395,770,1.86,2.2,{v:'X',look:[.95,-.05],brow:.95,lid:.2,tilt:.02,L:['down','down',1],R:['down','down',1]});shout(g,'WHO PAID?',1270,800,268,{c:'#f0202c',o:'#fffdf6',w:.17,rot:-.05})},
+ B(g){wallBg(g,1050,500,1300,'#7a3a34');g.save();g.translate(960,540);g.scale(.62,.62);g.translate(-(PLX+2400),-(PLY+1290));g.globalAlpha=.92;g.drawImage(plate,PLX,PLY,4800,2580);g.restore();g.fillStyle='#0d090977';g.fillRect(0,0,W,H);const r=rng('thB'),X=1290,Y=530;for(let i=0;i<46;i++){const a=i/46*6.283+r()*.1,l=1500,x=X+Math.cos(a)*l,y=Y+Math.sin(a)*l*.8;yarn(g,curve([x,y],[X+Math.cos(a)*180,Y+Math.sin(a)*120],.03+r()*.05),i%3?11:19,{glow:.9,a:.95})}
+   const h=g.createRadialGradient(X,Y,120,X,Y,720);h.addColorStop(0,'#ff4a4a77');h.addColorStop(1,'#ff4a4a00');g.fillStyle=h;g.fillRect(0,0,W,H);blit(g,youcard(),X,Y,{sc:1.86,rot:-.035});
+   detective(g,330,800,1.72,2.2,{v:'E',look:[.95,-.2],brow:-.75,lid:.08,tilt:.03,L:['down','down',1],R:['down','down',1]})},
+ C(g){wallBg(g,1360,420,1300,'#6f7a4e');const st=(x,y,n,sc)=>{for(let i=0;i<n;i++){const r=rng('tc'+i);blit(g,bundle(1+i%4,320),x+(r()-.5)*36*sc,y-i*118*sc,{sc,rot:(r()-.5)*.035})}};st(1180,1010,7,1.55);st(1660,1040,7,1.6);
+   g.fillStyle='#4a3322';g.fillRect(0,1030,W,60);
+   shout(g,'$900',1400,300,372,{c:'#fff',o:'#8e0f18',w:.13,rot:-.03});shout(g,'BILLION',1400,606,284,{c:'#ffdf5a',o:'#120d0c',w:.15,rot:-.03});
+   blit(g,bill('tb',330,146),262,455,{rot:-.07,sc:.95});shout(g,'1955',262,110,128,{c:'#ffdf5a',w:.2,rot:-.03});shout(g,'$7,500',262,262,176,{c:'#fff',w:.18,rot:-.03});
+   detective(g,560,935,1.3,2.2,{v:'D',look:[.8,-.95],brow:-.8,lid:.04,tilt:-.07,L:['down','down',1],R:['down','down',1]})}};
+function thumb(k,q=.92){T9[k](G);const c=document.createElement('canvas');c.width=1280;c.height=720;const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(cv,0,0,1280,720);return c.toDataURL('image/jpeg',q)}

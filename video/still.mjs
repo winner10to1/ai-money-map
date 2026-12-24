@@ -1,0 +1,8 @@
+// node still.mjs <page> <out prefix> t1 t2 ... : saves single frames
+import { launch } from './cdp.mjs'; import { writeFileSync, createReadStream, existsSync } from 'node:fs'; import http from 'node:http'; import { join, extname } from 'node:path';
+const [,, page, out, ...ts] = process.argv, T = { '.html': 'text/html', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png', '.json': 'application/json', '.css': 'text/css', '.ttf': 'font/ttf', '.woff2': 'font/woff2' }, root = join(import.meta.dirname, 'stage');
+const s = http.createServer((q, r) => { const f = join(root, decodeURIComponent(new URL(q.url, 'http://x').pathname)); if (!existsSync(f)) { r.writeHead(404); return r.end() } r.writeHead(200, { 'content-type': T[extname(f)] || 'application/octet-stream' }); createReadStream(f).pipe(r) }).listen(0, '127.0.0.1');
+await new Promise(r => s.once('listening', r)); const T0 = Date.now(), b = await launch({ args: ['--disable-gpu', '--disable-accelerated-2d-canvas'] });
+try { const p = await b.page(`http://127.0.0.1:${s.address().port}/${page}`, 1920, 1080, 1); const n = await p.run('READY.catch(e=>"ERR "+e.stack)'); console.log('things', n, p.logs.slice(0, 5));
+  const T1 = Date.now(); console.log('ready', T1 - T0, 'ms'); for (const t of ts) { const r = await p.run(`(()=>{const a=performance.now();const c=frame(${t});const m=performance.now()-a;return[c.toDataURL('image/jpeg',.86).slice(23),Math.round(m),Math.round(performance.now()-a)]})()`); writeFileSync(`${out}-${String(t).padStart(6, '0')}.jpg`, Buffer.from(r[0], 'base64')); if (process.env.V) console.log(t, r[1], r[2] + ' ms') } console.log('drew in', Date.now() - T1, 'ms'); if (p.logs.length) console.log(p.logs.slice(0, 8)) }
+finally { await b.close(); s.close() }

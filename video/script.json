@@ -1,0 +1,712 @@
+[
+ {
+  "scene": "open",
+  "title": "ChatGPT is free",
+  "id": "o1",
+  "say": "Ask ChatGPT a question, and here’s your bill. Zero.",
+  "cc": "Ask ChatGPT a question, and here’s your bill. Zero.",
+  "pause": 0.5,
+  "src": []
+ },
+ {
+  "scene": "open",
+  "title": "ChatGPT is free",
+  "id": "o2",
+  "say": "More than a billion people use it every week. About eleven in twelve of them pay nothing.",
+  "cc": "More than a billion people use it every week. About 11 in 12 of them pay nothing.",
+  "pause": 0.35,
+  "src": [
+   "https://mlq.ai/news/chatgpt-tops-100-million-paying-subscribers-as-dots-comes-to-20-plus/"
+  ]
+ },
+ {
+  "scene": "open",
+  "title": "ChatGPT is free",
+  "id": "o3",
+  "say": "But the answers aren’t free to make. From July to September, the company behind it reportedly took in about ten billion dollars. And it lost about thirteen and a half.",
+  "cc": "But the answers aren’t free to make. From July to September, the company behind it reportedly took in about $10 billion. And it lost about $13.5 billion.",
+  "pause": 0.55,
+  "src": [
+   "https://finance.yahoo.com/technology/ai/articles/openai-cash-burn-reportedly-set-203821451.html"
+  ]
+ },
+ {
+  "scene": "open",
+  "title": "ChatGPT is free",
+  "id": "o4",
+  "say": "So somebody else is paying for your answers. I wanted to know who.",
+  "cc": "So somebody else is paying for your answers. I wanted to know who.",
+  "pause": 0.6,
+  "src": []
+ },
+ {
+  "scene": "board",
+  "title": "The board",
+  "id": "b1",
+  "say": "So I followed the money. It took six hundred cards, and more than a thousand strings.",
+  "cc": "So I followed the money. It took 600 cards, and more than 1,000 strings.",
+  "pause": 0.4,
+  "src": []
+ },
+ {
+  "scene": "board",
+  "title": "The board",
+  "id": "b2",
+  "say": "And the last string led somewhere I didn’t expect.",
+  "cc": "And the last string led somewhere I didn’t expect.",
+  "pause": 0.5,
+  "src": []
+ },
+ {
+  "scene": "board",
+  "title": "The board",
+  "id": "b3",
+  "say": "One rule before we start. Every string on this board has a source. The link is below, so you can check me.",
+  "cc": "One rule before we start. Every string on this board has a source. The link is below, so you can check me.",
+  "pause": 0.45,
+  "src": []
+ },
+ {
+  "scene": "board",
+  "title": "The board",
+  "id": "b4",
+  "say": "This isn’t a crime. But it is a mystery.",
+  "cc": "This isn’t a crime. But it is a mystery.",
+  "pause": 0.8,
+  "src": []
+ },
+ {
+  "scene": "rich",
+  "title": "Suspect 1: the billionaires",
+  "id": "r1",
+  "say": "First suspects. The billionaires.",
+  "cc": "First suspects. The billionaires.",
+  "pause": 0.4,
+  "src": []
+ },
+ {
+  "scene": "rich",
+  "title": "Suspect 1: the billionaires",
+  "id": "r2",
+  "say": "December 2015. OpenAI starts out as a charity. Elon Musk, Sam Altman, Peter Thiel and others promise it one billion dollars.",
+  "cc": "December 2015. OpenAI starts out as a charity. Elon Musk, Sam Altman, Peter Thiel and others promise it $1 billion.",
+  "pause": 0.35,
+  "src": [
+   "https://openai.com/index/introducing-openai/"
+  ]
+ },
+ {
+  "scene": "rich",
+  "title": "Suspect 1: the billionaires",
+  "id": "r3",
+  "say": "So how much turned up? By OpenAI’s own count, less than forty-five million from Musk, and a bit over ninety from everybody else.",
+  "cc": "So how much turned up? By OpenAI’s own count, less than $45 million from Musk, and a bit over $90 million from everybody else.",
+  "pause": 0.4,
+  "src": [
+   "https://openai.com/index/openai-elon-musk/"
+  ]
+ },
+ {
+  "scene": "rich",
+  "title": "Suspect 1: the billionaires",
+  "id": "r4",
+  "say": "That’s about thirteen cents for every dollar they promised.",
+  "cc": "That’s about 13 cents for every dollar they promised.",
+  "pause": 0.45,
+  "src": [
+   "https://openai.com/index/openai-elon-musk/"
+  ]
+ },
+ {
+  "scene": "rich",
+  "title": "Suspect 1: the billionaires",
+  "id": "r5",
+  "say": "Remember that. A promise is not a payment. On my board, a solid string is money that moved. A dashed string is a promise. And there are a lot of dashed strings.",
+  "cc": "Remember that. A promise is not a payment. On my board, a solid string is money that moved. A dashed string is a promise. And there are a lot of dashed strings.",
+  "pause": 0.5,
+  "src": []
+ },
+ {
+  "scene": "rich",
+  "title": "Suspect 1: the billionaires",
+  "id": "r6",
+  "say": "So, not the billionaires. They only got it started.",
+  "cc": "So, not the billionaires. They only got it started.",
+  "pause": 0.7,
+  "src": []
+ },
+ {
+  "scene": "past",
+  "title": "How it began",
+  "id": "p1",
+  "say": "Nineteen fifty-five. A scientist called John McCarthy asks the Rockefeller Foundation for thirteen thousand five hundred dollars, for a summer workshop on something new. The proposal calls it artificial intelligence. They offer seven thousand five hundred.",
+  "cc": "1955. A scientist called John McCarthy asks the Rockefeller Foundation for $13,500, for a summer workshop on something new. The proposal calls it “artificial intelligence”. They offer $7,500.",
+  "pause": 0.45,
+  "src": [
+   "https://resource.rockarch.org/?p=22217"
+  ]
+ },
+ {
+  "scene": "past",
+  "title": "How it began",
+  "id": "p2",
+  "say": "For decades after that, it’s mostly governments who pay. When the results disappoint, they stop. People call those years the AI winters.",
+  "cc": "For decades after that, it’s mostly governments who pay. When the results disappoint, they stop. People call those years the AI winters.",
+  "pause": 0.45,
+  "src": [
+   "https://en.wikipedia.org/wiki/AI_winter"
+  ]
+ },
+ {
+  "scene": "past",
+  "title": "How it began",
+  "id": "p3",
+  "say": "Then come three strange little bets.",
+  "cc": "Then come three strange little bets.",
+  "pause": 0.35,
+  "src": []
+ },
+ {
+  "scene": "past",
+  "title": "How it began",
+  "id": "p4",
+  "say": "Nineteen eighty-seven. Taiwan’s government asks an engineer called Morris Chang to start a chip company. His idea is a factory that only makes other companies’ chips. Intel says no. Texas Instruments says no. So the government puts in almost half the money itself. Keep an eye on that one.",
+  "cc": "1987. Taiwan’s government asks an engineer called Morris Chang to start a chip company. His idea is a factory that only makes other companies’ chips. Intel says no. Texas Instruments says no. So the government puts in almost half the money itself. Keep an eye on that one.",
+  "pause": 0.4,
+  "src": [
+   "https://en.wikipedia.org/wiki/TSMC"
+  ]
+ },
+ {
+  "scene": "past",
+  "title": "How it began",
+  "id": "p5",
+  "say": "Nineteen ninety-three. Three engineers start a company with forty thousand dollars, to make graphics chips for video games. They call it Nvidia.",
+  "cc": "1993. Three engineers start a company with $40,000, to make graphics chips for video games. They call it Nvidia.",
+  "pause": 0.4,
+  "src": [
+   "https://en.wikipedia.org/wiki/Nvidia"
+  ]
+ },
+ {
+  "scene": "past",
+  "title": "How it began",
+  "id": "p6",
+  "say": "And in twenty twelve, two students in Toronto teach a computer to recognise pictures, on two of those gaming cards, in a bedroom. It beats everybody.",
+  "cc": "And in 2012, two students in Toronto teach a computer to recognise pictures, on two of those gaming cards, in a bedroom. It beats everybody.",
+  "pause": 0.4,
+  "src": [
+   "https://en.wikipedia.org/wiki/AlexNet"
+  ]
+ },
+ {
+  "scene": "past",
+  "title": "How it began",
+  "id": "p7",
+  "say": "That winter, their professor puts the three of them up for auction. By email. From a casino hotel at Lake Tahoe. Google pays forty-four million dollars, for a company with three people in it.",
+  "cc": "That winter, their professor puts the three of them up for auction. By email. From a casino hotel at Lake Tahoe. Google pays $44 million, for a company with three people in it.",
+  "pause": 0.75,
+  "src": [
+   "https://www.wired.com/story/secret-auction-race-ai-supremacy-google-microsoft-baidu/"
+  ]
+ },
+ {
+  "scene": "tech",
+  "title": "Suspect 2: big tech",
+  "id": "t1",
+  "say": "Which brings us to suspect number two. Big tech.",
+  "cc": "Which brings us to suspect number two. Big tech.",
+  "pause": 0.4,
+  "src": []
+ },
+ {
+  "scene": "tech",
+  "title": "Suspect 2: big tech",
+  "id": "t2",
+  "say": "Microsoft has paid OpenAI twelve billion dollars. Amazon has put eighteen billion into its rival, Anthropic. Google bought thirty billion dollars’ worth of Anthropic this year alone.",
+  "cc": "Microsoft has paid OpenAI $12 billion. Amazon has put $18 billion into its rival, Anthropic. Google bought $30 billion worth of Anthropic this year alone.",
+  "pause": 0.4,
+  "src": [
+   "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R10.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000040/amzn-20260930.htm",
+   "https://equibles.com/research/anthropics-s-1-checked-against-amazon-google-microsoft-and-broadcom-filings"
+  ]
+ },
+ {
+  "scene": "tech",
+  "title": "Suspect 2: big tech",
+  "id": "t3",
+  "say": "But watch where the money goes next.",
+  "cc": "But watch where the money goes next.",
+  "pause": 0.4,
+  "src": []
+ },
+ {
+  "scene": "tech",
+  "title": "Suspect 2: big tech",
+  "id": "t4",
+  "say": "Anthropic has promised to spend about a hundred and ten billion dollars with Amazon, on computing. And a hundred and twenty-one, with Google.",
+  "cc": "Anthropic has promised to spend about $110 billion with Amazon, on computing. And $121 billion with Google.",
+  "pause": 0.35,
+  "src": [
+   "https://ppc.land/amazon-google-and-microsoft-hold-269bn-of-anthropic-compute-contracts/",
+   "https://sec-api.io/insights/anthropic-ant-ipo-83-00-a-share-81-3bn-offering-and-the-first-trading-hours-sec-filing-analysis"
+  ]
+ },
+ {
+  "scene": "tech",
+  "title": "Suspect 2: big tech",
+  "id": "t5",
+  "say": "Nvidia put a reported thirty billion into OpenAI. And OpenAI runs on Nvidia’s chips.",
+  "cc": "Nvidia put a reported $30 billion into OpenAI. And OpenAI runs on Nvidia’s chips.",
+  "pause": 0.35,
+  "src": [
+   "https://www.cnbc.com/2026/09/04/nvidia-ai-investments-99-billion.html"
+  ]
+ },
+ {
+  "scene": "tech",
+  "title": "Suspect 2: big tech",
+  "id": "t6",
+  "say": "The string goes out, and it comes back. The one giving the money is also the shop.",
+  "cc": "The string goes out, and it comes back. The one giving the money is also the shop.",
+  "pause": 0.5,
+  "src": []
+ },
+ {
+  "scene": "tech",
+  "title": "Suspect 2: big tech",
+  "id": "t7",
+  "say": "That’s not illegal. It’s not even new. Car makers lend you money to buy their cars. But it makes one question very hard to answer. How much of this comes from customers?",
+  "cc": "That’s not illegal. It’s not even new. Car makers lend you money to buy their cars. But it makes one question very hard to answer. How much of this comes from customers?",
+  "pause": 0.7,
+  "src": []
+ },
+ {
+  "scene": "claude",
+  "title": "A conflict of interest",
+  "id": "c1",
+  "say": "And here I have to stop, and tell you something.",
+  "cc": "And here I have to stop, and tell you something.",
+  "pause": 0.5,
+  "src": []
+ },
+ {
+  "scene": "claude",
+  "title": "A conflict of interest",
+  "id": "c2",
+  "say": "The research behind this board, and the words I’m saying, came from an AI called Claude. And Claude is made by this company. Anthropic.",
+  "cc": "The research behind this board, and the words I’m saying, came from an AI called Claude. And Claude is made by this company. Anthropic.",
+  "pause": 0.5,
+  "src": []
+ },
+ {
+  "scene": "claude",
+  "title": "A conflict of interest",
+  "id": "c3",
+  "say": "So that’s a conflict of interest. Check this part twice.",
+  "cc": "So that’s a conflict of interest. Check this part twice.",
+  "pause": 0.8,
+  "src": []
+ },
+ {
+  "scene": "debt",
+  "title": "Suspect 3: the lenders",
+  "id": "d1",
+  "say": "Suspect number three. The lenders.",
+  "cc": "Suspect number three. The lenders.",
+  "pause": 0.4,
+  "src": []
+ },
+ {
+  "scene": "debt",
+  "title": "Suspect 3: the lenders",
+  "id": "d2",
+  "say": "Even big tech can’t pay for all of this out of its own pocket. This year, five of the biggest borrowed almost two hundred and ninety billion dollars, by selling bonds.",
+  "cc": "Even big tech can’t pay for all of this out of its own pocket. This year, five of the biggest borrowed almost $290 billion, by selling bonds.",
+  "pause": 0.4,
+  "src": [
+   "https://www.amcompute.com/insights/ai-bond-issuance-by-month"
+  ]
+ },
+ {
+  "scene": "debt",
+  "title": "Suspect 3: the lenders",
+  "id": "d3",
+  "say": "And then there are the promises. OpenAI’s computing deals were reported at about seven hundred and fifty billion dollars, up to twenty thirty. And Anthropic’s own filing says it has promised about nine hundred billion, over a longer time.",
+  "cc": "And then there are the promises. OpenAI’s computing deals were reported at about $750 billion, up to 2030. And Anthropic’s own filing says it has promised about $900 billion, over a longer time.",
+  "pause": 0.4,
+  "src": [
+   "https://finance.yahoo.com/technology/ai/articles/openai-cash-burn-reportedly-set-203821451.html",
+   "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm"
+  ]
+ },
+ {
+  "scene": "debt",
+  "title": "Suspect 3: the lenders",
+  "id": "d4",
+  "say": "This is what Anthropic sold in the first nine months of this year. Thirty-three billion.",
+  "cc": "This is what Anthropic sold in the first nine months of this year. $33 billion.",
+  "pause": 0.5,
+  "src": [
+   "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm"
+  ]
+ },
+ {
+  "scene": "debt",
+  "title": "Suspect 3: the lenders",
+  "id": "d5",
+  "say": "And this is what it promised.",
+  "cc": "And this is what it promised.",
+  "pause": 3.3,
+  "src": []
+ },
+ {
+  "scene": "debt",
+  "title": "Suspect 3: the lenders",
+  "id": "d6",
+  "say": "To be fair, that’s spread over many years. Its sales are growing very fast. And it just raised about ninety billion by selling shares. But it has to keep growing.",
+  "cc": "To be fair, that’s spread over many years. Its sales are growing very fast. And it just raised about $90 billion by selling shares. But it has to keep growing.",
+  "pause": 0.5,
+  "src": [
+   "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm",
+   "https://www.anthropic.com/news/ipo-close"
+  ]
+ },
+ {
+  "scene": "debt",
+  "title": "Suspect 3: the lenders",
+  "id": "d7",
+  "say": "Because this market is jumpy. In January twenty twenty-five, a small Chinese lab called DeepSeek showed the world a cheaper model. Nvidia lost almost six hundred billion dollars of value. In one day.",
+  "cc": "Because this market is jumpy. In January 2025, a small Chinese lab called DeepSeek showed the world a cheaper model. Nvidia lost almost $600 billion of value. In one day.",
+  "pause": 0.7,
+  "src": [
+   "https://www.cnbc.com/2025/01/27/nvidia-sheds-almost-600-billion-in-market-cap-biggest-drop-ever.html"
+  ]
+ },
+ {
+  "scene": "gov",
+  "title": "Suspect 4: governments",
+  "id": "g1",
+  "say": "Suspect number four. Governments. They’re back.",
+  "cc": "Suspect number four. Governments. They’re back.",
+  "pause": 0.4,
+  "src": []
+ },
+ {
+  "scene": "gov",
+  "title": "Suspect 4: governments",
+  "id": "g2",
+  "say": "Washington swapped chip grants for shares, and now it owns a piece of Intel.",
+  "cc": "Washington swapped chip grants for shares, and now it owns a piece of Intel.",
+  "pause": 0.3,
+  "src": [
+   "https://www.intc.com/news-events/press-releases/detail/1748/intel-and-trump-administration-reach-historic-agreement"
+  ]
+ },
+ {
+  "scene": "gov",
+  "title": "Suspect 4: governments",
+  "id": "g3",
+  "say": "China set up a chip fund of about fifty billion dollars. Its third.",
+  "cc": "China set up a chip fund of about $50 billion. Its third.",
+  "pause": 0.3,
+  "src": [
+   "https://m.huxiu.com/article/3081683.html"
+  ]
+ },
+ {
+  "scene": "gov",
+  "title": "Suspect 4: governments",
+  "id": "g4",
+  "say": "And a fund from Abu Dhabi has money in OpenAI, in Anthropic, and in xAI. Three rivals. One investor.",
+  "cc": "And a fund from Abu Dhabi has money in OpenAI, in Anthropic, and in xAI. Three rivals. One investor.",
+  "pause": 0.45,
+  "src": [
+   "https://www.cnbc.com/2026/07/01/mgx-ai-fund-uae-49-billion.html"
+  ]
+ },
+ {
+  "scene": "gov",
+  "title": "Suspect 4: governments",
+  "id": "g5",
+  "say": "And that factory in Taiwan? It’s called TSMC. It makes Nvidia’s AI chips. In its last quarter it sold almost forty-seven billion dollars’ worth of chips. And the government that said yes still owns six percent.",
+  "cc": "And that factory in Taiwan? It’s called TSMC. It makes Nvidia’s AI chips. In its last quarter it sold almost $47 billion worth of chips. And the government that said yes still owns 6%.",
+  "pause": 0.75,
+  "src": [
+   "https://thenextweb.com/news/tsmc-q3-2026-record-profit-prudent-2027",
+   "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch4.pdf"
+  ]
+ },
+ {
+  "scene": "vote",
+  "title": "Who decides",
+  "id": "v1",
+  "say": "So a lot of people are paying. Who decides?",
+  "cc": "So a lot of people are paying. Who decides?",
+  "pause": 0.45,
+  "src": []
+ },
+ {
+  "scene": "vote",
+  "title": "Who decides",
+  "id": "v2",
+  "say": "The companies and funds on this board employ about sixteen million people. Most of them don’t work on AI. The AI labs themselves have about forty-five thousand.",
+  "cc": "The companies and funds on this board employ about 16 million people. Most of them don’t work on AI. The AI labs themselves have about 45,000.",
+  "pause": 0.4,
+  "src": [
+   "https://winner10to1.github.io/ai-money-map/#people"
+  ]
+ },
+ {
+  "scene": "vote",
+  "title": "Who decides",
+  "id": "v3",
+  "say": "But look at ten of the biggest names. At six of them, the founders have more votes than everybody else put together. That’s fifteen people. You could fit them in a small bus.",
+  "cc": "But look at ten of the biggest names. At six of them, the founders have more votes than everybody else put together. That’s 15 people. You could fit them in a small bus.",
+  "pause": 0.5,
+  "src": [
+   "https://the-ai-money-map.pages.dev/#votes"
+  ]
+ },
+ {
+  "scene": "vote",
+  "title": "Who decides",
+  "id": "v4",
+  "say": "At SpaceX, which owns xAI, Elon Musk alone has about eighty-four percent of the votes. At Meta, Mark Zuckerberg has sixty-one. At Anthropic, seven founders have sixty-one between them.",
+  "cc": "At SpaceX, which owns xAI, Elon Musk alone has about 84% of the votes. At Meta, Mark Zuckerberg has 61%. At Anthropic, seven founders have 61% between them.",
+  "pause": 0.4,
+  "src": [
+   "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+  ]
+ },
+ {
+  "scene": "vote",
+  "title": "Who decides",
+  "id": "v5",
+  "say": "At those companies, you can buy the shares. You can’t win the vote.",
+  "cc": "At those companies, you can buy the shares. You can’t win the vote.",
+  "pause": 0.8,
+  "src": []
+ },
+ {
+  "scene": "why",
+  "title": "The motive",
+  "id": "w1",
+  "say": "Now, every case needs a motive. Why would anybody promise nine hundred billion dollars for this?",
+  "cc": "Now, every case needs a motive. Why would anybody promise $900 billion for this?",
+  "pause": 0.45,
+  "src": []
+ },
+ {
+  "scene": "why",
+  "title": "The motive",
+  "id": "w2",
+  "say": "Partly because customers want it now. But the big prize is what they hope is at the end of the string. An AI that’s good enough to build a better AI. And then that one builds a better one. It’s called recursive self-improvement.",
+  "cc": "Partly because customers want it now. But the big prize is what they hope is at the end of the string. An AI that’s good enough to build a better AI. And then that one builds a better one. It’s called recursive self-improvement.",
+  "pause": 0.5,
+  "src": [
+   "https://www.anthropic.com/institute/recursive-self-improvement"
+  ]
+ },
+ {
+  "scene": "why",
+  "title": "The motive",
+  "id": "w3",
+  "say": "Is it happening? Partly. Anthropic says its own AI wrote more than eighty percent of the code it added in May. OpenAI wants an automated AI researcher by March twenty twenty-eight.",
+  "cc": "Is it happening? Partly. Anthropic says its own AI wrote more than 80% of the code it added in May. OpenAI wants an automated AI researcher by March 2028.",
+  "pause": 0.35,
+  "src": [
+   "https://www.anthropic.com/institute/recursive-self-improvement",
+   "https://openai.com/index/research-acceleration-view-inside-openai/"
+  ]
+ },
+ {
+  "scene": "why",
+  "title": "The motive",
+  "id": "w4",
+  "say": "But people still make most of the big choices. And the researchers who checked say it doesn’t run by itself. Not yet.",
+  "cc": "But people still make most of the big choices. And the researchers who checked say it doesn’t run by itself. Not yet.",
+  "pause": 0.5,
+  "src": [
+   "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "https://forecastingresearch.org/research/recursive-self-improvement",
+   "https://arxiv.org/pdf/2609.15802"
+  ]
+ },
+ {
+  "scene": "why",
+  "title": "The motive",
+  "id": "w5",
+  "say": "So what speeds it up? Smarter AI. More computers. More money. And work that a machine can check.",
+  "cc": "So what speeds it up? Smarter AI. More computers. More money. And work that a machine can check.",
+  "pause": 0.4,
+  "src": []
+ },
+ {
+  "scene": "why",
+  "title": "The motive",
+  "id": "w6",
+  "say": "What slows it down? It still needs human judgment. And a giant data centre takes about two years to build.",
+  "cc": "What slows it down? It still needs human judgment. And a giant data centre takes about two years to build.",
+  "pause": 0.4,
+  "src": [
+   "https://epoch.ai/trends"
+  ]
+ },
+ {
+  "scene": "why",
+  "title": "The motive",
+  "id": "w7",
+  "say": "And then there’s the switch. A few people can speed this up, or slow it down.",
+  "cc": "And then there’s the switch. A few people can speed this up, or slow it down.",
+  "pause": 0.9,
+  "src": []
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y1",
+  "say": "Which brings me back to where I started. Who’s paying?",
+  "cc": "Which brings me back to where I started. Who’s paying?",
+  "pause": 0.45,
+  "src": []
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y2",
+  "say": "Big tech. Lenders. Governments. But they all got that money from somewhere. So I followed each string one step further.",
+  "cc": "Big tech. Lenders. Governments. But they all got that money from somewhere. So I followed each string one step further.",
+  "pause": 0.5,
+  "src": []
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y3",
+  "say": "Big tech. From July to September, Meta took in sixty-three billion dollars from ads. And it put thirty-five billion into buildings and machines. So when you scroll past an ad, that’s part of where it goes.",
+  "cc": "Big tech. From July to September, Meta took in $63 billion from ads. And it put $35 billion into buildings and machines. So when you scroll past an ad, that’s part of where it goes.",
+  "pause": 0.3,
+  "src": [
+   "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+  ]
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y3b",
+  "say": "And free ChatGPT shows ads too now, in the United States, Britain and a few other countries.",
+  "cc": "And free ChatGPT shows ads too now, in the United States, Britain and a few other countries.",
+  "pause": 0.45,
+  "src": [
+   "https://openai.com/index/testing-ads-in-chatgpt/"
+  ]
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y4",
+  "say": "The funds. In America, public pension funds, the kind that teachers and police pay into, had at least five hundred and seventy-eight billion dollars in AI-related companies. And the fund for teachers in Ontario owns a slice of Anthropic.",
+  "cc": "The funds. In America, public pension funds, the kind that teachers and police pay into, had at least $578 billion in AI-related companies. And the fund for teachers in Ontario owns a slice of Anthropic.",
+  "pause": 0.45,
+  "src": [
+   "https://247wallst.com/investing/2026/11/06/state-pension-funds-have-at-least-578-billion-riding-on-tumbling-ai-stocks/",
+   "https://www.otpp.com/en-ca/about-us/news-and-insights/2026/ontario-teachers-announces-positive-2025-results/"
+  ]
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y5",
+  "say": "Governments. That’s taxes. Texas alone is giving up three point two billion dollars of sales tax on data centres, over two years.",
+  "cc": "Governments. That’s taxes. Texas alone is giving up $3.2 billion of sales tax on data centres, over two years.",
+  "pause": 0.45,
+  "src": [
+   "https://www.texastribune.org/2026/04/08/texas-data-centers-sales-tax-break-billion-dollars/"
+  ]
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y6",
+  "say": "And the power. On America’s biggest grid, the independent watchdog puts twenty-nine billion dollars of charges down to data centres, spread over four years. The grid’s customers pay those.",
+  "cc": "And the power. On America’s biggest grid, the independent watchdog puts $29 billion of charges down to data centres, spread over four years. The grid’s customers pay those.",
+  "pause": 0.6,
+  "src": [
+   "https://www.utilitydive.com/news/pjm-data-centers-capacity-auction-imm-bowring/825626/"
+  ]
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y7",
+  "say": "There was one suspect I hadn’t looked at.",
+  "cc": "There was one suspect I hadn’t looked at.",
+  "pause": 1.5,
+  "src": []
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y8",
+  "say": "You.",
+  "cc": "You.",
+  "pause": 1.6,
+  "src": []
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y9",
+  "say": "You scroll for it. You save for it. You pay tax for it. You might even be paying its electricity bill.",
+  "cc": "You scroll for it. You save for it. You pay tax for it. You might even be paying its electricity bill.",
+  "pause": 0.7,
+  "src": []
+ },
+ {
+  "scene": "you",
+  "title": "The last string",
+  "id": "y10",
+  "say": "So AI isn’t free. You’ve just been paying somewhere else.",
+  "cc": "So AI isn’t free. You’ve just been paying somewhere else.",
+  "pause": 1.0,
+  "src": []
+ },
+ {
+  "scene": "end",
+  "title": "The case stays open",
+  "id": "e1",
+  "say": "How much of it is yours? Nobody publishes that number. I looked.",
+  "cc": "How much of it is yours? Nobody publishes that number. I looked.",
+  "pause": 0.6,
+  "src": []
+ },
+ {
+  "scene": "end",
+  "title": "The case stays open",
+  "id": "e2",
+  "say": "That doesn’t make it a scam. It could be the best money we ever spent. Or the worst. But if you’re paying, you get to ask questions.",
+  "cc": "That doesn’t make it a scam. It could be the best money we ever spent. Or the worst. But if you’re paying, you get to ask questions.",
+  "pause": 0.5,
+  "src": []
+ },
+ {
+  "scene": "end",
+  "title": "The case stays open",
+  "id": "e3",
+  "say": "So ask. The whole board is public. And if you find a mistake, tell me.",
+  "cc": "So ask. The whole board is public. And if you find a mistake, tell me.",
+  "pause": 0.7,
+  "src": []
+ },
+ {
+  "scene": "end",
+  "title": "The case stays open",
+  "id": "e4",
+  "say": "The case stays open.",
+  "cc": "The case stays open.",
+  "pause": 2.2,
+  "src": []
+ }
+]

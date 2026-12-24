@@ -1,0 +1,7 @@
+"""Checks a finished film: length, black or frozen pictures, sound level, and that sound and picture start together. verify.py <file> <expected seconds>"""
+import sys,subprocess,re,json
+f,want=sys.argv[1],float(sys.argv[2]);p=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration,size:stream=codec_type,codec_name,width,height,duration,start_time,nb_frames,color_space','-of','json',f],capture_output=True,text=True).stdout)
+for s in p['streams']: print({k:s.get(k) for k in('codec_type','codec_name','width','height','duration','start_time','nb_frames','color_space') if s.get(k)})
+print('length',p['format']['duration'],'wanted',want,'| size',round(int(p['format']['size'])/1e6),'MB')
+a=subprocess.Popen(['ffmpeg','-hide_banner','-nostats','-hwaccel','auto','-i',f,'-map','0:v','-vf','scale=480:-2,blackdetect=d=0.2:pix_th=0.06,freezedetect=n=0.0015:d=1.5','-f','null','-'],stderr=subprocess.PIPE,text=True);b=subprocess.Popen(['ffmpeg','-hide_banner','-nostats','-i',f,'-map','0:a','-af','ebur128=peak=true:framelog=quiet,silencedetect=n=-55dB:d=1.2','-f','null','-'],stderr=subprocess.PIPE,text=True)
+v=a.communicate()[1];u=b.communicate()[1];print('black:',re.findall(r'black_start:([\d.]+) black_end:([\d.]+)',v));print('frozen:',re.findall(r'freeze_start: ([\d.]+)',v),re.findall(r'freeze_duration: ([\d.]+)',v));print('sound:',re.findall(r'I:\s+(-[\d.]+) LUFS',u)[-1:],'LUFS, peak',re.findall(r'Peak:\s+(-?[\d.]+) dBFS',u),'silence',re.findall(r'silence_start: ([\d.]+)',u),re.findall(r'silence_duration: ([\d.]+)',u))

@@ -1,0 +1,3 @@
+# Draws the whole film in 12 parts, four at a time. A part that is already complete is skipped, so it can be started again
+N=12; D=610.9; one(){ p=$1; a=$(python -c "print(round($p*$D/$N*24)/24)"); b=$(python -c "print(round(($p+1)*$D/$N*24)/24)"); f=out/parts/p$(printf %02d $p).mp4; [ -f "$f.ok" ] && return; CRF=15 PRESET=veryfast node render.mjs stage.html "$f" $a $b 24 > "$f.log" 2>&1 && grep -q "^done" "$f.log" && ! grep -q "LOG\|ERR" "$f.log" && touch "$f.ok"; tail -n 1 "$f.log"; }
+w(){ for p in $@; do one $p; done; }; date +%H:%M:%S; w 0 4 8 & sleep 2; w 1 5 9 & sleep 2; w 2 6 10 & sleep 2; w 3 7 11 & wait; date +%H:%M:%S; ls out/parts/*.ok | wc -l

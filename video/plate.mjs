@@ -1,0 +1,9 @@
+// Photographs the real board without its strings, and writes down where every pin and string is
+import { launch, sleep } from './cdp.mjs'; import { writeFileSync, createReadStream, existsSync } from 'node:fs'; import http from 'node:http'; import { join, extname } from 'node:path';
+const [,, root, out] = process.argv, T = { '.html': 'text/html', '.json': 'application/json' }, s = http.createServer((q, r) => { const f = join(root, decodeURIComponent(new URL(q.url, 'http://x').pathname)); if (!existsSync(f)) { r.writeHead(404); return r.end() } r.writeHead(200, { 'content-type': T[extname(f)] || 'application/octet-stream' }); createReadStream(f).pipe(r) }).listen(0, '127.0.0.1');
+await new Promise(r => s.once('listening', r)); const b = await launch();
+try { const p = await b.page(`http://127.0.0.1:${s.address().port}/index.html`, 1600, 860, 1); await p.run('document.fonts.ready.then(()=>new Promise(r=>setTimeout(r,900)))');
+  await p.send('Emulation.setDeviceMetricsOverride', { width: 1600, height: 860, deviceScaleFactor: 3, mobile: false });
+  await p.run(`(async()=>{window.__nostr=1;Object.defineProperty(window,'devicePixelRatio',{get:()=>3});const s=document.createElement('style');s.textContent='header,#ctl,#key{display:none!important}';document.head.append(s);dispatchEvent(new Event('resize'));const z=document.getElementById('zoom');[...z.querySelectorAll('button')].find(b=>/Whole/.test(b.innerText)).click();z.style.display='none';await new Promise(r=>setTimeout(r,1200))})()`);
+  const info = await p.run('window.__x()'); console.log('zoom', info.k, 'pins', Object.keys(info.n).length, 'strings', info.e.length, await p.run('[document.getElementById("c").width,document.getElementById("c").height]'), p.logs);
+  writeFileSync(out + '/plate.jpg', await p.shot('jpeg', 90)); writeFileSync(out + '/board.js', 'const BD=' + JSON.stringify(info) + ';\n') } finally { await b.close(); s.close() }
