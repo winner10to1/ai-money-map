@@ -59,4 +59,9 @@ python tools/build_all.py            # rebuilds the pages and spreadsheets after
 
 ## Reuse
 
-No licence has been chosen yet, so please ask before you reuse the text or the code. The facts belong to nobody, and the links show where each one comes from.
+You may reuse all of this, also commercially, if you give credit.
+
+- **Code** (the page code, `tools/`, and the scripts in `video/`): [MIT](LICENSE).
+- **Data, text, pictures and the film** (`docs/data.json`, `data/`, the words on the pages, the film and its script): [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Credit it as "AI money map by winner10to1", link to this repo, and say if you changed anything.
+
+The facts themselves belong to nobody, and the links show where each one comes from. Company names, and the pages the sources link to, belong to their owners.
