@@ -25,7 +25,7 @@ Figures are as of 23 December 2026. This is not investment advice.
 
 Claude, an AI made by Anthropic, did the research and built this. **Anthropic is on the board**, so check those parts with extra care.
 
-- Every string says how good its evidence is: 428 are *confirmed* (a filing, or both sides said so), 602 are *reported* by the press, 101 are *announced*, and 11 are *disputed*.
+- Every string says how good its evidence is: 429 are *confirmed* (a filing, or both sides said so), 601 are *reported* by the press, 101 are *announced*, and 11 are *disputed*.
 - Other Claude agents opened the sources behind about 1,000 of the claims. A separate reviewer went over the board twice. What they found was corrected before it went public.
 - No person has checked every line.
 - These rest on one source or on thin ones, so treat them with care: SpaceX's plan to buy about $250B of Nvidia chips, OpenAI's $250B Azure promise, the shares held by Terry Gou and Barry Lam, the OpenAI Foundation's share today, and the strings for Thrive, Kioxia, Helix, Nscale, IREN, Vulcan, Temasek, Magnetar and Hua Hong.
