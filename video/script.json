@@ -283,33 +283,6 @@
   "src": []
  },
  {
-  "scene": "claude",
-  "title": "A conflict of interest",
-  "id": "c1",
-  "say": "And here I have to stop, and tell you something.",
-  "cc": "And here I have to stop, and tell you something.",
-  "pause": 0.5,
-  "src": []
- },
- {
-  "scene": "claude",
-  "title": "A conflict of interest",
-  "id": "c2",
-  "say": "The research behind this board, and the words I’m saying, came from an AI called Claude. And Claude is made by this company. Anthropic.",
-  "cc": "The research behind this board, and the words I’m saying, came from an AI called Claude. And Claude is made by this company. Anthropic.",
-  "pause": 0.5,
-  "src": []
- },
- {
-  "scene": "claude",
-  "title": "A conflict of interest",
-  "id": "c3",
-  "say": "So that’s a conflict of interest. Check this part twice.",
-  "cc": "So that’s a conflict of interest. Check this part twice.",
-  "pause": 0.8,
-  "src": []
- },
- {
   "scene": "debt",
   "title": "Suspect 3: the lenders",
   "id": "d1",
@@ -465,6 +438,17 @@
   "say": "But look at ten of the biggest names. At six of them, the founders have more votes than everybody else put together. That’s fifteen people. You could fit them in a small bus.",
   "cc": "But look at ten of the biggest names. At six of them, the founders have more votes than everybody else put together. That’s 15 people. You could fit them in a small bus.",
   "pause": 0.5,
+  "src": [
+   "https://the-ai-money-map.pages.dev/#votes"
+  ]
+ },
+ {
+  "scene": "vote",
+  "title": "Who decides",
+  "id": "v3b",
+  "say": "How? When you buy a share, you usually get one vote. The founders kept special shares, with many more. So they can own less than half of the company, and still win.",
+  "cc": "How? When you buy a share, you usually get one vote. The founders kept special shares, with many more. So they can own less than half of the company, and still win.",
+  "pause": 0.45,
   "src": [
    "https://the-ai-money-map.pages.dev/#votes"
   ]

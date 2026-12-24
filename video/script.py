@@ -34,10 +34,6 @@ S=[
  ('t5','Nvidia put a reported thirty billion into OpenAI. And OpenAI runs on Nvidia’s chips.','Nvidia put a reported $30 billion into OpenAI. And OpenAI runs on Nvidia’s chips.',.35,['https://www.cnbc.com/2026/09/04/nvidia-ai-investments-99-billion.html']),
  ('t6','The string goes out, and it comes back. The one giving the money is also the shop.',None,.5,[]),
  ('t7','That’s not illegal. It’s not even new. Car makers lend you money to buy their cars. But it makes one question very hard to answer. How much of this comes from customers?',None,.7,[])]),
-('claude','A conflict of interest',[
- ('c1','And here I have to stop, and tell you something.',None,.5,[]),
- ('c2','The research behind this board, and the words I’m saying, came from an AI called Claude. And Claude is made by this company. Anthropic.',None,.5,[]),
- ('c3','So that’s a conflict of interest. Check this part twice.',None,.8,[])]),
 ('debt','Suspect 3: the lenders',[
  ('d1','Suspect number three. The lenders.',None,.4,[]),
  ('d2','Even big tech can’t pay for all of this out of its own pocket. This year, five of the biggest borrowed almost two hundred and ninety billion dollars, by selling bonds.','Even big tech can’t pay for all of this out of its own pocket. This year, five of the biggest borrowed almost $290 billion, by selling bonds.',.4,['https://www.amcompute.com/insights/ai-bond-issuance-by-month']),
@@ -56,6 +52,7 @@ S=[
  ('v1','So a lot of people are paying. Who decides?',None,.45,[]),
  ('v2','The companies and funds on this board employ about sixteen million people. Most of them don’t work on AI. The AI labs themselves have about forty-five thousand.','The companies and funds on this board employ about 16 million people. Most of them don’t work on AI. The AI labs themselves have about 45,000.',.4,['https://winner10to1.github.io/ai-money-map/#people']),
  ('v3','But look at ten of the biggest names. At six of them, the founders have more votes than everybody else put together. That’s fifteen people. You could fit them in a small bus.','But look at ten of the biggest names. At six of them, the founders have more votes than everybody else put together. That’s 15 people. You could fit them in a small bus.',.5,['https://the-ai-money-map.pages.dev/#votes']),
+ ('v3b','How? When you buy a share, you usually get one vote. The founders kept special shares, with many more. So they can own less than half of the company, and still win.',None,.45,['https://the-ai-money-map.pages.dev/#votes']),
  ('v4','At SpaceX, which owns xAI, Elon Musk alone has about eighty-four percent of the votes. At Meta, Mark Zuckerberg has sixty-one. At Anthropic, seven founders have sixty-one between them.','At SpaceX, which owns xAI, Elon Musk alone has about 84% of the votes. At Meta, Mark Zuckerberg has 61%. At Anthropic, seven founders have 61% between them.',.4,['https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm']),
  ('v5','At those companies, you can buy the shares. You can’t win the vote.',None,.8,[])]),
 ('why','The motive',[

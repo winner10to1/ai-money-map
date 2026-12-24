@@ -49,9 +49,7 @@ Found a mistake? Tell me in the comments, or here: https://github.com/winner10to
 CHAPTERS
 {chap}
 
-HOW THIS WAS MADE
-The research and the script are by Claude, an AI made by Anthropic. Anthropic is one of the companies in this video, so that is a conflict of interest: check that part twice. The voice is made by a computer. The detective is a drawing. The pictures, the music and the sounds are made with code, without AI video.
-
+Research help: Claude, made by Anthropic, one of the companies in the video. The voice is computer-made and the detective is a drawing.
 Not financial advice. Figures are as of December 2026.
 
 MAIN SOURCES

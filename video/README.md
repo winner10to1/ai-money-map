@@ -5,7 +5,7 @@ Ten minutes, 24 pictures a second, all drawn by code. It tells the story of the 
 - **Watch it:** https://the-ai-money-map.pages.dev/#film
 - **Script and sources:** `script.py`. Each line lists the pages its figures come from.
 
-Claude, an AI made by Anthropic, wrote the script and the code. Anthropic is one of the companies in the film, and the film says so at 3:58. The voice is made by a computer. The detective is a drawing. There is no AI video in it.
+Claude, an AI made by Anthropic, wrote the script and the code. Anthropic is one of the companies in the film, so check those parts with extra care. The voice is made by a computer. The detective is a drawing. There is no AI video in it.
 
 ## How it works
 
@@ -25,7 +25,7 @@ node render.mjs stage.html part.mp4 0 60 24          # draws the first minute, w
 node dump.mjs                                        # writes the list of sound cues
 python audio.py stage out && python balance.py out   # makes the sound (needs stage/voice.wav)
 mkdir -p out/parts && bash full.sh && bash finish.sh  # draws the whole film in twelve parts, joins them and adds the sound
-python verify.py out/yt.mp4 610.9                    # checks length, black or frozen pictures and loudness
+python verify.py out/yt.mp4 604.13                    # checks length, black or frozen pictures and loudness
 ```
 
 One minute of film takes about six minutes to draw, so `full.sh` draws four parts at the same time. Each part needs about half a gigabyte of memory. `finish.sh` uses an Nvidia graphics card for the YouTube file; without one, change `h264_nvenc` to `libx264`.
